@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"pan_fukinuke_day","xoff":0.5,"dark":0.2,"label":"ROOM TOUR 11.29","title":["ぐるりと見る","わが家のLDK"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"pan_ldk_pro","xoff":0.15,"label":"01","title":["ダイニング"],"sub":"キッチンの前"},
+ {"type":"photo","photo":"pan_kitchen_pro","xoff":0.5,"label":"02","title":["キッチン"],"sub":"木目の天井とタイルの壁"},
+ {"type":"photo","photo":"pan_dining_low","xoff":0.5,"label":"03","title":["ダイニングとリビング"],"sub":"テーブルの横から"},
+ {"type":"text","photo":"pan_ldk_day2","xoff":0.3,"dark":0.5,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["新居の家電の話をします","よければ見てください"]}
+]
