@@ -54,6 +54,7 @@
 | 2026-11-29 | 18時 | 今夜のリール予告 | kitchen_table（dark）／「今夜20時 公開」新居の家電11点 いくらになった？（3つから選ぶクイズ型の2回目：見積もり 約178万円が、別の店で ①約150万円 ②約125万円 ③約100万円・答えは今夜20時のリールで・※2025年・僕の場合です。金額はBOSS本人の体験。店の名前は出していない） stories/2026-11-29_18.jpg | 投稿ずみ |
 | 2026-11-29 | 20時 | 今夜のリール | videos/2026-11-29_kaden-kingaku.mp4（家電・本当の金額入り） | 投稿ずみ（20:01ごろ・自動投稿成功） |
 | 2026-11-30 | 8時 | 家づくりメモ | dining_low／「年末、家族で 家の話を1つだけ」いつごろ・どのあたりに住みたいか・まずは話してみませんか stories/2026-11-30_08.jpg | 投稿ずみ |
+| 2026-11-30 | 12時 | 写真スライド | テーマ「近くで見る わが家の小物」5枚（表紙 pendant／clock／fan／olive（上寄りの切り出し）／最後は予告「今夜20時 リール公開・30年ローンと50年ローン 毎月の返済額の話をします」fan2。金額は出さない） stories/2026-11-30_slide/ | 投稿予約ずみ |
 
 ## 家づくりメモのネタ候補（使ったら消す。足してよい）
 - 「お湯は41度以下・10分までが目安」冬のお風呂は、熱すぎ・長すぎに気をつける／写真 washroom_pro, laundry（11/26 追加・季節ネタ。出典は log/insights.md の 11/26：消費者庁・神戸市。「体の心配は医師へ」を小さく入れる）
@@ -83,8 +84,8 @@
 ## スライドで使った写真（12時の写真スライド用。2026/11/23 BOSS指示「写真を変えてバリエーションを増やして」）
 - 決まり：写真3枚のうち2枚以上は「まだスライドで使っていない写真」にする。表紙も、直近7日のスライドで使った写真は使わない。使ったらこの表に日付を書き足す。
 - 横長の `pan_` 写真は、spec.json の "xoff"（0=左・0.5=真ん中・1=右）を変えると、1枚から別の場面を2〜3つ切り出せる。同じ pan_ 写真を使うときは前回と違う xoff にする（例「pan_ldk_pro@0.1」と書く）。
-- まだ使っていない写真（11/29 時点）：clock door_shadow fan fan2 kitchen_day ldk_low_p pan_above_sofa pan_kitchen_day pan_kitchen_living pan_ldk_day roof_sky walllight wic
-- 使った写真（日付）：above_p（11/18） ／ above_sofa（11/18・11/22） ／ blue_tile（11/17・11/21） ／ cat（11/22） ／ ceiling_wood（11/17・11/21） ／ fromabove（11/18） ／ fukinuke_day（11/17） ／ fukinuke_day2（11/20） ／ kitchen_front（11/21） ／ kitchen_pro（11/19） ／ kitchen_table（11/21） ／ ldk_above（11/18） ／ ldk_day（11/20） ／ ldk_pro（11/19） ／ ldk_tall（11/17） ／ ldk_wide（11/20） ／ living_sofa（11/20） ／ living_sofa2（11/20・11/22） ／ pan_above（11/18） ／ pan_ldk_low（11/22） ／ pan_tv_night（11/19） ／ pendant（11/17） ／ roof_day（11/22） ／ roof_night（11/19） ／ roof_pro（11/19） ／ stairs_view（11/18・11/27） ／ table（11/21） ／ toilet（11/19） ／ tvwall_up（11/17） ／ washroom（11/19） ／ washroom_tile（11/17・11/26） ／ wall_angle（11/23） ／ tile（11/23） ／ tile_dark（11/23） ／ tile_white（11/23） ／ tile_close（11/23） ／ sky（11/24） ／ pan_roof_day@0.56・@1.0（11/24） ／ pan_roof_pro@0.5（11/24） ／ pan_roof_night@1.0（11/24） ／ louver（11/25） ／ stripes（11/25） ／ steps（11/25） ／ olive（11/25） ／ washroom_pro（11/26） ／ washroom_mirror（11/26） ／ laundry（11/26） ／ corridor（11/26） ／ stairs（11/27） ／ ldk_stairs（11/27） ／ ldk_stairs_low（11/27） ／ pan_stairs_low@0.08（11/27） ／ pan_tv_day@0.5（11/28） ／ tv_low（11/28） ／ living_tv（11/28） ／ clock_gold（11/28） ／ dining_low（11/28・最後の1枚） ／ pan_fukinuke_day@0.5（11/29） ／ pan_ldk_pro@0.15（11/29） ／ pan_kitchen_pro@0.5（11/29） ／ pan_dining_low@0.5（11/29） ／ pan_ldk_day2@0.3（11/29・最後の1枚）
+- まだ使っていない写真（11/30 時点）：door_shadow kitchen_day ldk_low_p pan_above_sofa pan_kitchen_day pan_kitchen_living pan_ldk_day roof_sky walllight wic
+- 使った写真（日付）：above_p（11/18） ／ above_sofa（11/18・11/22） ／ blue_tile（11/17・11/21） ／ cat（11/22） ／ ceiling_wood（11/17・11/21） ／ fromabove（11/18） ／ fukinuke_day（11/17） ／ fukinuke_day2（11/20） ／ kitchen_front（11/21） ／ kitchen_pro（11/19） ／ kitchen_table（11/21） ／ ldk_above（11/18） ／ ldk_day（11/20） ／ ldk_pro（11/19） ／ ldk_tall（11/17） ／ ldk_wide（11/20） ／ living_sofa（11/20） ／ living_sofa2（11/20・11/22） ／ pan_above（11/18） ／ pan_ldk_low（11/22） ／ pan_tv_night（11/19） ／ pendant（11/17） ／ roof_day（11/22） ／ roof_night（11/19） ／ roof_pro（11/19） ／ stairs_view（11/18・11/27） ／ table（11/21） ／ toilet（11/19） ／ tvwall_up（11/17） ／ washroom（11/19） ／ washroom_tile（11/17・11/26） ／ wall_angle（11/23） ／ tile（11/23） ／ tile_dark（11/23） ／ tile_white（11/23） ／ tile_close（11/23） ／ sky（11/24） ／ pan_roof_day@0.56・@1.0（11/24） ／ pan_roof_pro@0.5（11/24） ／ pan_roof_night@1.0（11/24） ／ louver（11/25） ／ stripes（11/25） ／ steps（11/25） ／ olive（11/25） ／ washroom_pro（11/26） ／ washroom_mirror（11/26） ／ laundry（11/26） ／ corridor（11/26） ／ stairs（11/27） ／ ldk_stairs（11/27） ／ ldk_stairs_low（11/27） ／ pan_stairs_low@0.08（11/27） ／ pan_tv_day@0.5（11/28） ／ tv_low（11/28） ／ living_tv（11/28） ／ clock_gold（11/28） ／ dining_low（11/28・最後の1枚） ／ pan_fukinuke_day@0.5（11/29） ／ pan_ldk_pro@0.15（11/29） ／ pan_kitchen_pro@0.5（11/29） ／ pan_dining_low@0.5（11/29） ／ pan_ldk_day2@0.3（11/29・最後の1枚） ／ pendant（11/17・11/30 表紙） ／ clock（11/30） ／ fan（11/30） ／ olive（11/25・11/30） ／ fan2（11/30・最後の1枚）
 - 使わない写真：above_stairs・ext_night（近所の家・車が写る）。pan_kitchen_living の右側（xoff 0.7以上）は窓の外に近所の建物が写るので使わない（11/23 確認）。
 - BOSSから新しい写真が届いたら `kit/h/` に足し（縦は1160×2000、横長は高さ2000で `pan_` を付ける）、README の写真一覧とこの「まだ使っていない写真」に書き足す。
 
@@ -94,18 +95,17 @@
 - 冬の水まわり（11/26 の「いい風呂の日」で washroom_pro・washroom_mirror・laundry・corridor を使った。次に使うときは wic・toilet・washroom など別の写真で）／写真 wic, toilet, washroom, washroom_tile（11/26 書き直し・季節ネタ）
 - 屋上の一日（昼・夕方・夜）／写真 roof_day, roof_sky, roof_pro, roof_night
 - 水まわりツアー（洗面・ランドリー・トイレ）／写真 washroom_pro, washroom_mirror, laundry, toilet
-- わが家の小物（時計・オリーブ・ファン）／写真 clock_gold, olive, fan, pendant
 - 外まわり（外壁・空・ルーバー）／写真 sky, wall_angle, louver, olive
 - 冬のわが家（朝の光・あたたかい色のあかり）／写真 fukinuke_day, ldk_day, walllight, pendant, living_sofa（11/18 追加・季節ネタ）
 - 最後の1枚の問いは「2つから選ぶだけ」にする（例：白っぽいあかり派？オレンジ派？）。「番号をDMで」は反応0だった（11/19 追加）
 - 最後の1枚は「DMで教えて」の問いをやめて、「今夜20時のリールの予告」にする（問いは2回とも返信0。11/20 追加）
 - 冬じたく（あたたかい色のあかり・ファン・厚手のカーテンまわり）／写真 fan, fan2, pendant, living_sofa, ldk_day（11/20 追加・季節ネタ）
 - 年末の大そうじ前に見る わが家の収納と水まわり／写真 wic, laundry, washroom_pro, corridor（11/21 追加・季節ネタ）
-- 使ったテーマ：わが家の素材を公開（11/17）／2階から見たわが家（11/18）／わが家のあかり（11/19）／昼のリビング（11/20）／わが家のキッチンまわり（11/21）／日曜の午後 くつろぐ場所（11/22）／タイルと壁を近くで見る（11/23）／屋上の昼と夜（11/24）／わが家の光と影（11/25）／いい風呂の日に わが家の水まわり（11/26）／階段のある わが家の景色（11/27）／冬の土曜日 長くいる場所（11/28）／ぐるりと見る わが家のLDK（11/29）
+- 使ったテーマ：わが家の素材を公開（11/17）／2階から見たわが家（11/18）／わが家のあかり（11/19）／昼のリビング（11/20）／わが家のキッチンまわり（11/21）／日曜の午後 くつろぐ場所（11/22）／タイルと壁を近くで見る（11/23）／屋上の昼と夜（11/24）／わが家の光と影（11/25）／いい風呂の日に わが家の水まわり（11/26）／階段のある わが家の景色（11/27）／冬の土曜日 長くいる場所（11/28）／ぐるりと見る わが家のLDK（11/29）／近くで見る わが家の小物（11/30）
 - 注意：pan_ldk_pro の右側（xoff 0.6以上）はテレビ台の上の写真立て（家族の写真）が大きく写るので使わない。左寄り（0.15）はダイニングとキッチンの壁になる（11/29 確認）
 - 注意：pan_stairs_low は真ん中（xoff 0.5）だと ldk_stairs_low とほぼ同じ絵になる。左寄り（0.08）なら階段が主役になる（11/27 確認）
 - 注意：kitchen_day と kitchen_pro はテレビ台の上に写真立てが写るので、大きく使うときは気をつける（11/21 確認）
-- 注意：walllight は器具のラベル（メーカー名）が読めるので、1枚もので大きく使わない（11/18 確認）
+- 注意：walllight は器具のラベル（メーカー名）が読めるので、1枚ものでもスライドでも使わない（11/18 確認。11/30 にスライドの大きさでも読めることを確認）
 - 注意：corridor は玄関の廊下ではなく「洗面からランドリー・浴室へ続く通路」の写真。白い壁が明るく、1枚ものでは見出しが読みにくい（11/25 確認）
 - 注意：kit/story.py の dark は、下のグラデーションの境目（上から約820px）に段ができる。明るい写真でも dark なしで読めることが多い（11/23 確認）
 - 注意：roof_sky は奥に近所の建物とアンテナが写るので使わない。pan_roof_night の左側（xoff 0.5以下）は遠くの建物と電柱、pan_roof_day の左側（xoff 0.5以下）は窓に近所の建物が映るので、右寄りで切り出す（11/24 確認）

@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"pendant","dark":0.2,"label":"ROOM TOUR 11.30","title":["近くで見る","わが家の小物"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"clock","label":"01","title":["壁の時計"],"sub":"金色の針と細い線"},
+ {"type":"photo","photo":"fan","label":"02","title":["天井のファン"],"sub":"吹き抜けの上"},
+ {"type":"photo","photo":"olive","yoff":0.15,"label":"03","title":["オリーブの木"],"sub":"外壁の前"},
+ {"type":"text","photo":"fan2","dark":0.5,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["30年ローンと50年ローン","毎月の返済額の話をします"]}
+]
