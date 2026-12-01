@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"pan_ldk_day","xoff":0.1,"dark":0.2,"label":"ROOM TOUR 12.01","title":["12月の昼","光の入るわが家"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"pan_kitchen_day","xoff":0.75,"label":"01","title":["キッチン"],"sub":"木目の天井とタイルの壁"},
+ {"type":"photo","photo":"pan_above_sofa","xoff":0.55,"label":"02","title":["リビングのソファ"],"sub":"2階から見たところ"},
+ {"type":"photo","photo":"door_shadow","label":"03","title":["ルーバーの影"],"sub":"光のしま模様"},
+ {"type":"text","photo":"ldk_low_p","dark":0.5,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["金利がちがうと 毎月の返済は","どう変わる？の話をします"]}
+]
