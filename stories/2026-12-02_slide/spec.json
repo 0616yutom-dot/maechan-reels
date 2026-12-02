@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"ldk_above","dark":0.2,"label":"ROOM TOUR 12.02","title":["大そうじの前に","わが家をひとまわり"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"wic","label":"01","title":["クローゼット"],"sub":"服をかける場所"},
+ {"type":"photo","photo":"pan_kitchen_living","xoff":0.15,"label":"02","title":["キッチン"],"sub":"コンロとレンジフード"},
+ {"type":"photo","photo":"pan_kitchen_day","xoff":0.15,"label":"03","title":["ダイニング"],"sub":"テーブルと青いタイルの壁"},
+ {"type":"text","photo":"tvwall_up","dark":0.5,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["35年ローンと40年ローン","毎月の返済額の話をします"]}
+]
