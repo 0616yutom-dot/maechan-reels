@@ -1,0 +1,11 @@
+[
+ {"type":"cover","photo":"pan_kitchen_pro","xoff":0.95,"dark":0.22,"label":"ROOM TOUR  わが家のキッチンを公開","title":["キッチンは、","見せる？ かくす？"],"sub":"スワイプして見てください →"},
+ {"type":"photo","photo":"kitchen_hood","label":"01","title":["コンロまわり"],"sub":"木目の天井の下にレンジフード"},
+ {"type":"photo","photo":"kitchen_front","label":"02","title":["正面から"],"sub":"リビングを向いた対面キッチン"},
+ {"type":"photo","photo":"ceiling_wood","label":"03","title":["木目の天井"],"sub":"キッチンの上だけ、天井を木目に"},
+ {"type":"photo","photo":"blue_tile","label":"04","title":["青いタイル"],"sub":"うしろの壁に貼ったタイルです"},
+ {"type":"photo","photo":"pan_kitchen_day","xoff":0.15,"label":"05","title":["昼のキッチン"],"sub":"明るい時間はこんな感じです"},
+ {"type":"photo","photo":"kitchen_table","label":"06","title":["ダイニング"],"sub":"キッチンのすぐ横にテーブル"},
+ {"type":"text","photo":"pan_kitchen_pro","xoff":0.3,"dark":0.62,"label":"QUESTION","title":["あなたは","どっち？"],"lines":["見せる派？ かくす派？","コメントで教えてください","どちらが正解、はありません"]},
+ {"type":"cta","photo":"pendant","title":["あとで見返せるよう","保存してください"],"word":"キッチン"}
+]
