@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"fukinuke_day2","dark":0.2,"label":"ROOM TOUR 12.03","title":["ソファのまわりを","ぐるりと公開"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"pan_tv_day","xoff":0.95,"label":"01","title":["吹き抜けの窓"],"sub":"ソファの横の大きな窓"},
+ {"type":"photo","photo":"pan_fukinuke_day","xoff":0.95,"label":"02","title":["テレビの壁"],"sub":"タイルの壁と間接照明"},
+ {"type":"photo","photo":"pan_dining_low","xoff":0.95,"label":"03","title":["階段の格子"],"sub":"リビングと階段のあいだ"},
+ {"type":"text","photo":"pan_ldk_day","xoff":0.6,"dark":0.5,"label":"TONIGHT","title":["今夜20時","写真で公開"],"lines":["わが家のキッチンを","お見せします"]}
+]
