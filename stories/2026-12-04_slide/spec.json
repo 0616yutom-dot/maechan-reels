@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"above_p","dark":0.2,"label":"ROOM TOUR 12.04","title":["角度を変えて見る","わが家のLDK"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"pan_above","xoff":0.1,"label":"01","title":["ダイニング"],"sub":"2階から ・ 次は 窓とソファ →"},
+ {"type":"photo","photo":"pan_ldk_low","xoff":0.9,"label":"02","title":["窓とソファ"],"sub":"床に近い高さから"},
+ {"type":"photo","photo":"pan_kitchen_pro","xoff":1.0,"label":"03","title":["キッチン"],"sub":"正面から"},
+ {"type":"text","photo":"living_sofa","dark":0.55,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["35年ローンと50年ローン","毎月いくらちがう？"]}
+]
