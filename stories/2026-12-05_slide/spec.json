@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"ldk_tall","dark":0.2,"label":"ROOM TOUR 12.05","title":["冬の土曜日","あたたかい色のあかり"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"pan_tv_night","xoff":0.9,"label":"01","title":["テレビの壁"],"sub":"夜のリビング ・ 次は キッチン →"},
+ {"type":"photo","photo":"pan_ldk_day2","xoff":0.85,"label":"02","title":["キッチン"],"sub":"天井の間接照明"},
+ {"type":"photo","photo":"pan_kitchen_day","xoff":0.3,"label":"03","title":["カップボード"],"sub":"タイルの壁と小さなあかり"},
+ {"type":"text","photo":"roof_night","dark":0.55,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["50年ローン","何歳で払い終わる？"]}
+]
