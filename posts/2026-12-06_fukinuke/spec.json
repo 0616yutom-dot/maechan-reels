@@ -1,0 +1,11 @@
+[
+ {"type":"cover","photo":"fukinuke_day","dark":0.22,"label":"ROOM TOUR  わが家の吹き抜けを公開","title":["吹き抜けは、","あり？ なし？"],"sub":"スワイプして見てください →"},
+ {"type":"photo","photo":"ldk_low_p","yoff":0.0,"label":"01","title":["下から見上げる"],"sub":"リビングの上が吹き抜けです"},
+ {"type":"photo","photo":"above_sofa","yoff":0.85,"label":"02","title":["2階から見下ろす"],"sub":"真上から見たリビングのソファ"},
+ {"type":"photo","photo":"fan","label":"03","title":["天井のファン"],"sub":"空気をまぜる羽根をつけています"},
+ {"type":"photo","photo":"ldk_wide","yoff":0.0,"label":"04","title":["階段と吹き抜け"],"sub":"1階と2階がひとつながりです"},
+ {"type":"photo","photo":"stairs","yoff":0.5,"label":"05","title":["階段"],"sub":"吹き抜けの横にあります"},
+ {"type":"text","photo":"tvwall_up","dark":0.66,"label":"COMPARE","title":["くらべると"],"lines":["あり：開放感・光が入りやすい","なし：2階の部屋を広くとれる","なし：冷暖房が効きやすい傾向","どちらが正解、はありません"]},
+ {"type":"text","photo":"fan2","dark":0.62,"label":"QUESTION","title":["あなたは","どっち？"],"lines":["あり派？ なし派？","コメントで教えてください","わが家は「あり」にしました"]},
+ {"type":"cta","photo":"stairs_view","title":["あとで見返せるよう","保存してください"],"word":"吹き抜け"}
+]
