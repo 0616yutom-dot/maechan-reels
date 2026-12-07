@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"kitchen_table","dark":0.2,"label":"ROOM TOUR 12.07","title":["わが家の","ダイニングまわり"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"pan_dining_low","xoff":0.1,"label":"01","title":["キッチンとダイニング"],"sub":"下がり天井 ・ 次は テーブル →"},
+ {"type":"photo","photo":"pan_kitchen_pro","xoff":0.0,"label":"02","title":["テーブルとベンチ"],"sub":"ダイニング"},
+ {"type":"photo","photo":"pan_fukinuke_day","xoff":0.1,"label":"03","title":["ガラスの引き戸"],"sub":"ダイニングの横"},
+ {"type":"text","photo":"ceiling_wood","dark":0.55,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["40年ローンと50年ローン","「毎月の返済額」の早見表"]}
+]
