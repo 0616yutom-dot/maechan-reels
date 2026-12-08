@@ -1,0 +1,11 @@
+[
+ {"type":"cover","photo":"roof_day","yoff":0.4,"dark":0.2,"label":"ROOM TOUR  わが家の屋上を公開","title":["屋上は、","あり？ なし？"],"sub":"スワイプして見てください →"},
+ {"type":"photo","photo":"pan_roof_day","xoff":0.8,"label":"01","title":["昼の屋上"],"sub":"いすとテーブルを置いています"},
+ {"type":"photo","photo":"sky","yoff":0.1,"label":"02","title":["外の壁と空"],"sub":"見上げると青空です"},
+ {"type":"photo","photo":"pan_roof_pro","xoff":0.5,"label":"03","title":["夜の屋上"],"sub":"天井にあかりを2つつけています"},
+ {"type":"photo","photo":"pan_roof_pro","xoff":0.97,"label":"04","title":["壁の水道"],"sub":"屋上に蛇口があります"},
+ {"type":"photo","photo":"pan_roof_night","xoff":1.0,"label":"05","title":["木の床と芝"],"sub":"夜はあかりで照らされます"},
+ {"type":"text","photo":"roof_pro","dark":0.66,"label":"COMPARE","title":["くらべると"],"lines":["あり：外でくつろぐ場所がふえる","なし：つくるお金がかからない","なし：手入れがかからない","どちらが正解、はありません"]},
+ {"type":"text","photo":"pan_roof_day","xoff":1.0,"dark":0.62,"label":"QUESTION","title":["あなたは","どっち？"],"lines":["あり派？ なし派？","コメントで教えてください","わが家は「あり」にしました"]},
+ {"type":"cta","photo":"sky","title":["あとで見返せるよう","保存してください"],"word":"空","note":"住宅ローンの早見表は プロフィールから"}
+]
