@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"kitchen_front","dark":0.2,"label":"ROOM TOUR 12.08","title":["3枚で見る","わが家のキッチン"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"pan_ldk_day2","xoff":0.6,"label":"01","title":["キッチンとダイニング"],"sub":"斜めから ・ 次は カップボード →"},
+ {"type":"photo","photo":"pan_ldk_pro","xoff":0.4,"label":"02","title":["カップボード"],"sub":"キッチンの背面"},
+ {"type":"photo","photo":"pan_ldk_low","xoff":0.1,"label":"03","title":["ベンチとキッチン"],"sub":"低い位置から"},
+ {"type":"text","photo":"roof_pro","dark":0.55,"label":"TONIGHT","title":["今夜20時","写真で公開"],"lines":["屋上は、あり？ なし？","わが家の屋上を公開"]}
+]
