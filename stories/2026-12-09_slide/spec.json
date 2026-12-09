@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"fukinuke_day","dark":0.2,"label":"ROOM TOUR 12.09","title":["3枚で見る","吹き抜けのLDK"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"pan_tv_day","xoff":0.1,"label":"01","title":["下がり天井とキッチン"],"sub":"木目の天井 ・ 次は テレビの壁 →"},
+ {"type":"photo","photo":"pan_tv_night","xoff":0.5,"label":"02","title":["テレビの壁"],"sub":"吹き抜けの下"},
+ {"type":"photo","photo":"ldk_wide","label":"03","title":["リビング"],"sub":"吹き抜けの下から"},
+ {"type":"text","photo":"ldk_stairs","dark":0.55,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["35年ローンと50年ローン","『毎月の返済額』の早見表","住宅ローン早見表 その6"]}
+]
