@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"roof_day","dark":0.2,"label":"ROOM TOUR 12.10","title":["3枚で見る","屋上の一日"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"pan_roof_day","xoff":0.78,"label":"01","title":["昼の屋上"],"sub":"壁と空 ・ 次は 夕ぐれ →"},
+ {"type":"photo","photo":"pan_roof_pro","xoff":0.95,"label":"02","title":["夕ぐれの屋上"],"sub":"壁と水栓"},
+ {"type":"photo","photo":"pan_roof_night","xoff":1.0,"label":"03","title":["夜の屋上"],"sub":"ウッドデッキとあかり"},
+ {"type":"text","photo":"stairs","dark":0.55,"label":"TONIGHT","title":["今夜20時","写真で公開"],"lines":["リビング階段は、あり？ なし？","わが家の階段を公開","住宅ローン早見表 その7は あす20時"]}
+]
