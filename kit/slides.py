@@ -73,7 +73,9 @@ def make(s):
         d.text(((W - ww) / 2, 775 + CY), word, font=F(64), fill=NAVY)
         c(d, 960 + CY, "@maechan_0616", F(40), GOLD)
         c(d, 1020 + CY, "宅建士が「家づくりで損しない知識」を発信中", F(32), CREAM)
-        if s.get("note"): c(d, 1120 + CY, s["note"], F(38), GOLD)   # 最後の1枚に足す1行（例：早見表はプロフィールから）
+        if s.get("note"): c(d, 1120 + CY, s["note"], F(38), GOLD)
+        if s.get("note2"): c(d, 1180 + CY, s["note2"], F(38), GOLD)   # 2行目（12/10 追加）
+   # 最後の1枚に足す1行（例：早見表はプロフィールから）
     else: raise SystemExit("type は cover / photo / text / cta")
     return im.convert("RGB")
 def main():

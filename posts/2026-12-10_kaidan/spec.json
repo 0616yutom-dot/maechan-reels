@@ -1,0 +1,11 @@
+[
+ {"type":"cover","photo":"ldk_stairs","yoff":0.35,"dark":0.2,"label":"ROOM TOUR  わが家の階段を公開","title":["リビング階段は、","あり？ なし？"],"sub":"スワイプして見てください →"},
+ {"type":"photo","photo":"stairs","yoff":0.5,"label":"01","title":["木の板の階段"],"sub":"板と板のあいだが空いています"},
+ {"type":"photo","photo":"stairs_view","yoff":0.6,"label":"02","title":["階段からのながめ"],"sub":"のぼる途中でリビングが見えます"},
+ {"type":"photo","photo":"ldk_stairs_low","yoff":0.3,"label":"03","title":["リビングの横に階段"],"sub":"ソファのすぐうしろです"},
+ {"type":"photo","photo":"pan_stairs_low","xoff":0.08,"label":"04","title":["黒い手すり"],"sub":"2階までつづいています"},
+ {"type":"photo","photo":"steps","yoff":0.5,"label":"05","title":["外の段"],"sub":"日ざしの影がうつります"},
+ {"type":"text","photo":"ldk_stairs","dark":0.68,"label":"COMPARE","title":["くらべると"],"lines":["あり：家族と顔を合わせやすい","なし：冷暖房が効きやすい傾向","なし：音やにおいが上がりにくい","どちらが正解、はありません"]},
+ {"type":"text","photo":"stairs","dark":0.64,"label":"QUESTION","title":["あなたは","どっち？"],"lines":["あり派？ なし派？","コメントで教えてください","わが家は「あり」にしました"]},
+ {"type":"cta","photo":"ldk_stairs_low","title":["あとで見返せるよう","保存してください"],"word":"階段","note":"住宅ローン早見表 その1〜6は プロフィールから","note2":"その7は あす金曜20時"}
+]
