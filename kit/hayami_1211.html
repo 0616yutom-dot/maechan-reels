@@ -1,0 +1,58 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#222;font-family:"Noto Sans CJK JP",sans-serif;font-weight:900}
+#bg{position:absolute;left:0;top:-210px;width:1080px;height:2130px;background:url(h/ldk_day.jpg) center/cover;transform-origin:50% 80%}
+#shade{position:absolute;inset:0;background:rgba(0,0,0,.30)}
+.ser{position:absolute;left:290px;width:500px;top:186px;text-align:center;font-size:34px;line-height:1.5;color:#000;background:#ffe600;border:5px solid #000;border-radius:28px}
+.ttl{position:absolute;left:0;width:1080px;top:250px;text-align:center;font-size:84px;line-height:1.1;color:#ffe600;-webkit-text-stroke:14px #000;paint-order:stroke fill;letter-spacing:-1px}
+.sub{position:absolute;left:0;width:1080px;top:358px;text-align:center;font-size:28px;color:#fff;font-weight:700;-webkit-text-stroke:7px #000;paint-order:stroke fill}
+.sub b{color:#ffe600;font-size:34px;font-weight:900}
+.big{position:absolute;left:0;width:1080px;top:400px;text-align:center;font-size:128px;line-height:1.15;color:#ff7a00;-webkit-text-stroke:18px #fff;paint-order:stroke fill;filter:drop-shadow(0 6px 0 rgba(0,0,0,.55))}
+.ray{position:absolute;width:12px;height:54px;background:#ffe600;border-radius:6px;border:2px solid #000}
+table{position:absolute;left:40px;top:562px;width:1000px;border-collapse:collapse;table-layout:fixed}
+td,th{border:5px solid #000;text-align:center;height:82px;font-size:52px;color:#000;white-space:nowrap}
+th{height:100px;font-size:40px;line-height:1.12}
+th small{display:block;font-size:28px;font-weight:900;color:#c00020}
+.c1{background:#ffe600;width:365px}.c2{background:#fff;width:270px;font-size:46px}.c3{background:#ff9a1f;width:365px}
+td span{display:inline-block}
+td i{font-style:normal;font-size:30px}
+.note{position:absolute;left:40px;width:1000px;top:1166px;text-align:center;font-size:24px;line-height:1.35;color:#fff;font-weight:700;-webkit-text-stroke:6px #000;paint-order:stroke fill}
+.one{position:absolute;left:0;width:1080px;top:1238px;text-align:center;font-size:46px;color:#fff;-webkit-text-stroke:10px #000;paint-order:stroke fill}
+.one b{color:#ffe600}
+.cta{position:absolute;left:90px;width:900px;top:1310px;text-align:center;font-size:36px;line-height:1.2;color:#000;background:#fff;border:5px solid #000;border-radius:22px;padding:8px 0 10px}
+.cta b{color:#e8002a;font-size:42px}
+.fol{position:absolute;left:0;width:1080px;top:1436px;text-align:center;font-size:46px;line-height:1.25;color:#fff;-webkit-text-stroke:8px #000;paint-order:stroke fill}.fol b{color:#ffe600}.fol small{display:block;font-size:36px}
+</style></head><body>
+<div id="bg"></div><div id="shade"></div>
+<div class="ser">住宅ローン早見表 その7</div>
+<div class="ttl">30年ローンと50年ローン</div>
+<div class="sub"><b>金利の例 2.0%</b>　※元利均等返済・ボーナス返済なし</div>
+<div class="big">毎月の返済額</div>
+<div id="rays"></div>
+<table>
+<tr><th class="c1">30年ローン<small>金利の例 2.0%</small></th><th class="c2">借入額</th><th class="c3">50年ローン<small>金利の例 2.0%</small></th></tr>
+<tbody id="tb"></tbody></table>
+<div class="note">※試算の例です。金利 年2.0%は例で、いまの金利ではありません。<br>金利・借り方で変わります。借りられる額や年数は、年齢や審査で決まります。</div>
+<div class="one" id="one">毎月は軽くなる。でも、<b>払う合計はふえます</b></div>
+<div class="cta">自分の条件での金額を知りたい方は<br><b>コメント／DMで！</b></div>
+<div class="fol" id="fol">その1〜6は <b>プロフィールから</b><small>フォローで その8 も届きます</small></div>
+<script>
+const rows=[["3,000","110,886","79,137"],["3,500","129,367","92,327"],["4,000","147,848","105,516"],["5,000","184,810","131,895"],["6,000","221,772","158,274"],["7,000","258,734","184,653"]];
+const tb=document.getElementById('tb');const cells=[];
+rows.forEach((r,i)=>{const tr=document.createElement('tr');
+ tr.innerHTML=`<td class="c1"><span><i>約</i>${r[1]}<i>円</i></span></td><td class="c2">${r[0]}<i>万円</i></td><td class="c3"><span><i>約</i>${r[2]}<i>円</i></span></td>`;
+ tb.appendChild(tr);const s=tr.querySelectorAll('span');cells.push(s[0],s[1]);});
+// 出る時刻：1行目の左は0秒から。あとは0.66秒ごと
+const T=cells.map((c,k)=>k==0?-1:0.5+0.66*(k-1));   // 最後 = 0.5+0.66*10 = 7.1
+const rays=document.getElementById('rays');
+[[150,419,-35],[110,484,-70],[150,549,-115],[930,419,35],[970,484,70],[930,549,115]].forEach(([x,y,a])=>{const d=document.createElement('div');d.className='ray';d.style.left=(x-6)+'px';d.style.top=(y-40)+'px';d.style.transform=`rotate(${a}deg)`;rays.appendChild(d);});
+const cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+function render(t){
+ document.getElementById('bg').style.transform=`scale(${1.0+0.06*t/11})`;
+ cells.forEach((c,k)=>{const u=cl((t-T[k])/0.22,0,1);if(T[k]<0){c.style.opacity=1;c.style.transform='none';return;}
+  const s=u<=0?0:(u<0.6?0.6+0.75*(u/0.6):1.35-0.35*((u-0.6)/0.4));c.style.opacity=u>0?1:0;c.style.transform=`scale(${s})`;});
+ const o=cl((t-7.6)/0.3,0,1);const o2=cl((t-8.5)/0.3,0,1);const f=document.getElementById('fol');f.style.opacity=o2;f.style.transform=`translateY(${(1-o2)*20}px)`;const e=document.getElementById('one');e.style.opacity=o;e.style.transform=`translateY(${(1-o)*20}px)`;
+ rays.style.opacity=0.75+0.25*Math.sin(t*6);
+}
+render(0);
+</script></body></html>
