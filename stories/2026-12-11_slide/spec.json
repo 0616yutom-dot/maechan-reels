@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"living_tv","dark":0.2,"label":"ROOM TOUR 12.11","title":["3枚で見る","わが家のリビング"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"pan_ldk_low","xoff":0.5,"label":"01","title":["テレビの壁"],"sub":"石目の壁とソファ ・ 次は 階段 →"},
+ {"type":"photo","photo":"pan_stairs_low","xoff":0.3,"label":"02","title":["リビングの階段"],"sub":"ガラスの手すりと梁"},
+ {"type":"photo","photo":"above_sofa","label":"03","title":["ソファ"],"sub":"2階から見たところ"},
+ {"type":"text","photo":"fan","dark":0.55,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["30年ローンと50年ローン","「毎月の返済額」の早見表","住宅ローン早見表 その7"]}
+]
