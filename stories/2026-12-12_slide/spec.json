@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"table","dark":0.2,"label":"ROOM TOUR 12.12","title":["3枚で見る","食卓のまわり"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"pan_above","xoff":0.5,"label":"01","title":["ダイニング"],"sub":"2階から見たところ ・ 次は 天井 →"},
+ {"type":"photo","photo":"pan_dining_low","xoff":0.3,"label":"02","title":["下がり天井"],"sub":"木目とダウンライト"},
+ {"type":"photo","photo":"pan_ldk_day","xoff":1.0,"label":"03","title":["キッチンのカウンター"],"sub":"間接照明と木の台"},
+ {"type":"text","photo":"tile_dark","dark":0.55,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["40年ローンと50年ローン","「毎月の返済額」の早見表","住宅ローン早見表 その8"]}
+]
