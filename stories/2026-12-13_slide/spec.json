@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"blue_tile","dark":0.2,"label":"ROOM TOUR 12.13","title":["3枚で見る","カウンターまわり"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"pan_kitchen_day","xoff":0.45,"label":"01","title":["シンク"],"sub":"カウンターの上 ・ 次は コンロ →"},
+ {"type":"photo","photo":"pan_kitchen_day","xoff":1.0,"label":"02","title":["コンロとレンジフード"],"sub":"カウンターの右はし"},
+ {"type":"photo","photo":"pan_kitchen_pro","xoff":0.25,"label":"03","title":["テーブルとベンチ"],"sub":"カウンターの横"},
+ {"type":"text","photo":"ldk_low_p","dark":0.55,"label":"TONIGHT","title":["今夜20時","写真を公開"],"lines":["照明は、","見せる？ かくす？","わが家のあかりを公開"]}
+]
