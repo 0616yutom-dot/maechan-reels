@@ -1,0 +1,11 @@
+[
+ {"type":"cover","photo":"pan_tv_night","xoff":0.3,"dark":0.2,"label":"ROOM TOUR  わが家のあかりを公開","title":["照明は、","見せる？ かくす？"],"sub":"スワイプして見てください →"},
+ {"type":"photo","photo":"pendant","yoff":0.0,"label":"01  見せる","title":["つり下げるあかり"],"sub":"ペンダントライト。壁に光のもよう"},
+ {"type":"photo","photo":"kitchen_pro_b","yoff":0.0,"label":"02  かくす","title":["天井にうめたあかり"],"sub":"ダウンライト。木の天井にならべています"},
+ {"type":"photo","photo":"ldk_pro_b","yoff":0.0,"label":"03  かくす","title":["壁の上のあかり"],"sub":"間接照明。あかりの元は見えません"},
+ {"type":"photo","photo":"pan_tv_night","xoff":0.8,"label":"04  見せる＋かくす","title":["夜のリビング"],"sub":"夜は こんなふうに見えます"},
+ {"type":"photo","photo":"roof_pro","yoff":0.75,"label":"05  屋上","title":["屋上の天井にも"],"sub":"うめたあかりを2つ つけています"},
+ {"type":"text","photo":"kitchen_pro_b","yoff":0.0,"dark":0.7,"label":"まとめ","title":["見せる？","かくす？"],"lines":["見せる：あかりの形も楽しめる","かくす：天井や壁がすっきり見える","わが家は 両方使っています","どちらが正解、はありません"]},
+ {"type":"text","photo":"pendant","yoff":0.0,"dark":0.66,"label":"QUESTION","title":["あなたは","どっち？"],"lines":["見せる派？ かくす派？","コメントで教えてください"]},
+ {"type":"cta","photo":"fan","title":["あとで見返せるよう","保存してください"],"word":"あかり","note":"住宅ローン早見表 その1〜8は プロフィールから","note2":"その9は あす月曜20時"}
+]
