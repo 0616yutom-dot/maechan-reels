@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"washroom_pro","dark":0.2,"label":"ROOM TOUR 12.15","title":["3枚で見る","洗面まわり"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"washroom_mirror_z","label":"01","title":["鏡と洗面ボウル"],"sub":"洗面台 ・ 次は 木のカウンター →"},
+ {"type":"photo","photo":"laundry_z","label":"02","title":["木のカウンター"],"sub":"洗面のとなり"},
+ {"type":"photo","photo":"corridor","label":"03","title":["浴室へつづく通路"],"sub":"洗面台の横から"},
+ {"type":"text","photo":"wic","dark":0.55,"label":"TONIGHT","title":["今夜20時","写真を公開"],"lines":["壁は、白だけ？","一面だけ変える？","わが家の壁を公開"]}
+]
