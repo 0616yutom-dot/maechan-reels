@@ -1,0 +1,9 @@
+[
+ {"type":"cover","photo":"tv_low","yoff":0.5,"dark":0.2,"label":"わが家のタイルの壁 3か所を公開","title":["壁は、白だけ？","一面だけ変える？"],"sub":"スワイプして見てください →"},
+ {"type":"photo","photo":"tvwall_up","yoff":0.3,"label":"01  リビング","title":["テレビのうしろの壁"],"sub":"石のもようのタイル。上からあかり"},
+ {"type":"photo","photo":"tile","yoff":0.3,"label":"02  キッチン","title":["キッチンの壁"],"sub":"青みのあるタイル。つやがあります"},
+ {"type":"photo","photo":"washroom_tile","yoff":0.2,"label":"03  洗面","title":["洗面台の壁"],"sub":"白いタイル。でこぼこの もよう"},
+ {"type":"text","photo":"tile_white","dark":0.7,"label":"くらべると","title":["白だけ？","一面だけ？"],"lines":["白だけ：明るく広く見えやすい","一面だけ変える：そこに目が行く","わが家は 一面だけタイルです","どちらが正解、はありません"]},
+ {"type":"text","photo":"wall_angle","dark":0.66,"label":"QUESTION","title":["あなたは","どっち？"],"lines":["白だけ派？ 一面だけ変える派？","コメントで教えてください"]},
+ {"type":"cta","photo":"tile_dark","title":["あとで見返せるよう","保存してください"],"word":"壁","note":"住宅ローン早見表 その1〜9は プロフィールから","note2":"その10は あす水曜20時"}
+]
