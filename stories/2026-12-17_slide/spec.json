@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"ldk_stairs","dark":0.2,"label":"ROOM TOUR 12.17","title":["3枚で見る","階段のまわり"],"sub":"タップして見てください →","sub2":"まずは 木の踏み板 →"},
+ {"type":"photo","photo":"stairs_step_z","label":"01","title":["木の踏み板"],"sub":"階段の下から ・ 次は 手すり →"},
+ {"type":"photo","photo":"stairs_rail_z","label":"02","title":["手すり"],"sub":"階段の上のほう"},
+ {"type":"photo","photo":"cat","label":"03","title":["階段の上"],"sub":"ねこの場所"},
+ {"type":"text","photo":"fukinuke_day2","dark":0.55,"label":"TONIGHT","title":["今夜20時","写真を公開"],"lines":["洗面と脱衣所は","いっしょ？ 分ける？","わが家の水まわりを公開","住宅ローン早見表 その11は あす20時"]}
+]

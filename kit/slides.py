@@ -49,6 +49,7 @@ def make(s):
         for i, x in enumerate(title):
             c(d, y, x, F(96), GOLD if i == len(title) - 1 and len(title) > 1 else CREAM); y += 120
         if s.get("sub"): c(d, 1250 + DY, s["sub"], F(36), CREAM)
+        if s.get("sub2"): c(d, 1306 + DY, s["sub2"], F(32), GOLD)   # 表紙の下の2行目（12/17 追加。例「まずは ◯◯ →」）
     elif t == "photo":
         im = base(s["photo"], s.get("yoff", 0.45), s.get("dark", 0), s.get("xoff", 0.5)); d = ImageDraw.Draw(im)
         c(d, 1075 + DY, s.get("label", ""), F(34), GOLD); d.line([(W / 2 - 40, 1128 + DY), (W / 2 + 40, 1128 + DY)], fill=GOLD, width=2)
