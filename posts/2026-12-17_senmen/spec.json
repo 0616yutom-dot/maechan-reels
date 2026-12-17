@@ -1,0 +1,9 @@
+[
+ {"type":"cover","photo":"washroom_pro","yoff":0.35,"dark":0.2,"label":"わが家の水まわりを公開","title":["洗面と脱衣所は","いっしょ？ 分ける？"],"sub":"スワイプして見てください →"},
+ {"type":"photo","photo":"washroom_mirror_z","yoff":0.3,"label":"01  洗面","title":["洗面台と鏡"],"sub":"白いタイルの壁。鏡は3枚"},
+ {"type":"photo","photo":"corridor","yoff":0.4,"label":"02  ろうか","title":["洗面台の奥に"],"sub":"おふろの前の部屋へ つづきます"},
+ {"type":"photo","photo":"laundry_z","yoff":0.3,"label":"03  脱衣所","title":["おふろの前の部屋"],"sub":"木のカウンター。奥が おふろ"},
+ {"type":"text","photo":"washroom","dark":0.72,"label":"くらべると","title":["いっしょ？","分ける？"],"lines":["いっしょ：場所をとらない","分ける：おふろ中も洗面を使いやすい","どちらが正解、はありません"]},
+ {"type":"text","photo":"laundry","dark":0.68,"label":"QUESTION","title":["あなたは","どっち？"],"lines":["いっしょ派？ 分ける派？","コメントで教えてください"]},
+ {"type":"cta","photo":"washroom_tile","title":["あとで見返せるよう","保存してください"],"word":"洗面","note":"住宅ローン早見表 その1〜10は プロフィールから","note2":"その11は あす金曜20時"}
+]
