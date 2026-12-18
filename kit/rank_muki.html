@@ -1,0 +1,18 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="rank.css"></head><body>
+<div id="stage"><div id="title"><span id="tg"></span><div id="ln"></div><div id="bg"></div></div><div id="panel"></div><div id="chips"></div><div id="bottom"></div></div>
+<script src="lib.js"></script><script src="rank.js"></script><script>
+// 12/18 ランキング解説型 ③「南道路じゃないとダメ？ 道路の向き 4つをくらべる」32.5秒
+build({
+ tag: '土地えらび', line: '南道路じゃないとダメ？', big: '道路の向き', chips: ['南', '東', '西', '北'],
+ bottom: '<em>道路の向き</em>で 暮らしが変わる<br>良い所・気をつける所を 4つ比較',
+ cta: '<em>保存</em>して 土地さがしで見返す<br><small>DMに</small><span class="pill">向き</span><small>と送るだけ @maechan_0616</small>',
+ scenes: [
+  {d: 3, dark: 1, big: '<em>南道路</em>が いちばん…<br><span class="no">とは かぎりません</span>', bigY: 14, svgY: 186, svg: ori('S') + sun(505, 330) + `<text x="820" y="215" text-anchor="middle" font-size="56" fill="#fff">東・西・北</text><text data-d="0.7" x="820" y="300" text-anchor="middle" font-size="56" fill="#ffe23d">にも 良い所</text>`},
+  {d: 5.5, k: 0, chip: '南', name: '南道路の土地', cap: '日当たりは◎。<em>値段と目線</em>も見る', capT: 2.2, svg: ori('S') + sun(505, 330) + pts([['o', 'リビングに日が入りやすい'], ['x', '値段は高めのことが多い'], ['x', '道から室内が見えやすい']])},
+  {d: 4, k: 1, done: 0, chip: '東', name: '東道路の土地', cap: '<em>朝</em>を明るくすごしたい人に', capT: 1.6, svg: ori('E') + pts([['o', '朝日が入りやすい'], ['x', '午後の日は入りにくいことも']], 590, 170)},
+  {d: 4, k: 2, done: 1, chip: '西', name: '西道路の土地', cap: '<em>午後</em>に家にいる人に。夏は対策を', capT: 1.6, svg: ori('W') + pts([['o', '午後に日が入る'], ['x', '夏の西日は対策を']], 590, 170)},
+  {d: 5.5, k: 3, done: 2, chip: '北', name: '北道路の土地', cap: '<em>庭とリビング</em>を 道からかくせる', capT: 2.2, svg: ori('N') + sun(505, 330) + pts([['o', '南側に庭をとりやすい'], ['o', '値段はおさえめのことが多い'], ['o', '道から室内が見えにくい']])},
+  {d: 5.5, k: -1, done: 3, chip: 'まとめ', name: '向きだけで決めない', cap: '<em>南側がどれだけ空くか</em>と 間取りで変わる', capT: 1.8, svg: lot(360, 20, 360, 300) + house(430, 40, 220, 120) + txt(540, 115, '家', {fs: 34, fg: '#fff'}) + `<rect x="376" y="232" width="328" height="74" rx="8" fill="${C.grass}"/>` + lot(360, 326, 360, 140) + house(430, 350, 220, 100, {fill: '#8d8d8d', roof: '#77736b'}) + txt(540, 412, '南のとなりの家', {fs: 26, fg: '#fff'}) + arrow(540, 250, 540, 168, {d: 0.5}) + arrow(540, 250, 540, 342, {d: 0.5}) + lab(820, 250, '南側の空き', {bg: C.red, fs: 30, d: 0.8}) + north(1010, 70)},
+  {d: 5, k: -1, done: 3, cta: 1, chip: '保存用', name: '道路の向き くらべ', list: [['南', '日当たり◎・値段は高め'], ['東', '朝日が入りやすい'], ['西', '午後に日が入る・夏は対策'], ['北', '南に庭・値段はおさえめ']], note: '※一般的な考え方です。まわりの建物・間取り・地域で変わります'}
+ ]});
+</script></body></html>

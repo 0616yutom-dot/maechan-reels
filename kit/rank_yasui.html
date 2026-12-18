@@ -1,0 +1,22 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="rank.css"></head><body>
+<div id="stage"><div id="title"><span id="tg"></span><div id="ln"></div><div id="bg"></div></div><div id="panel"></div><div id="chips"></div><div id="bottom"></div></div>
+<script src="lib.js"></script><script src="rank.js"></script><script>
+// 12/18 ランキング解説型 ②「安い土地 よくある理由 TOP5」34秒
+const NO = (a, b) => `1位は <em>${a}</em>でも <em>${b}</em>でも<br><span class="no">ありません</span>`;
+const blk = (y, t, d) => `<g data-d="${d}"><rect x="620" y="${y}" width="280" height="56" fill="${C.hl}" stroke="#fff" stroke-width="3"/><text x="760" y="${y + 39}" text-anchor="middle" font-size="28" fill="#fff">${t}</text></g>`;
+build({
+ tag: '安い土地', line: 'よくある理由', big: 'TOP5', chips: ['5位', '4位', '3位', '2位', '1位'],
+ bottom: '<em>安い土地</em>には 理由があります<br>理由が分かれば 選びやすくなる',
+ cta: '<em>保存</em>して 土地さがしで見返す<br><small>DMに</small><span class="pill">土地</span><small>と送るだけ @maechan_0616</small>',
+ scenes: [
+  {d: 3, dark: 1, big: NO('形', '道'), bigY: 14, svgY: 186, svg: plan({hl: {t4: C.red}, extra: lab(661, 122, '1位 ？', {bg: C.ink, fg: C.yel, fs: 40, d: 0})})},
+  {d: 4.5, k: 0, chip: '5位', name: '形が細長い・三角', cap: '建てられる<em>家の形</em>が かぎられる', svg: lot(170, 40, 130, 350) + house(195, 80, 80, 230) + `<polygon points="520,390 900,390 900,70" fill="${C.lot}" stroke="${C.lotS}" stroke-width="4"/>` + house(750, 260, 120, 100) + lab(235, 430, '細長い', {fs: 28, d: 0.3}) + lab(760, 430, '三角', {fs: 28, d: 0.7})},
+  {d: 4.5, k: 1, done: 0, chip: '4位', name: '旗竿地（はたざおち）', cap: '<em>通路のはば</em>と 車の出し入れを見る', svg: roadH(100, 384, 880, 80) + lot(180, 205, 306, 175) + lot(594, 205, 306, 175) + house(240, 235, 190, 110) + house(650, 235, 190, 110) + `<polygon points="180,30 900,30 900,200 590,200 590,380 490,380 490,200 180,200" fill="${C.hl}" stroke="${C.lotS}" stroke-width="4"/>` + house(440, 52, 200, 110) + lab(290, 112, '奥の土地', {fs: 28, d: 0.4}) + lab(540, 290, '通路', {bg: C.red, fs: 26, w: 96, d: 0.8}) + txt(540, 150, '', {}) + lab(790, 112, '道から通路で入る', {bg: '#fff', fg: C.ink, fs: 24, w: 230, d: 1.2})},
+  {d: 4.5, k: 2, done: 1, chip: '3位', name: '前の道がせまい', cap: '工事の車が入りにくく <em>費用がふえる</em>ことも', svg: narrow('truck', '入りにくい')},
+  {d: 4.5, k: 3, done: 2, chip: '2位', name: '高低差がある', cap: '壁や土の工事で <em>費用がふえる</em>ことも', svg: sideview('高さの差', '壁や土の工事')},
+  {d: 2, k: 4, done: 3, dark: 1, big: 'そして <em>1位</em>は…<br><span style="font-size:170px;line-height:230px;color:#ffe23d">？</span>', bigY: 130},
+  {d: 6, k: 4, done: 3, chip: '1位', name: 'べつに 工事のお金がかかる', cap: '安く見えても <em>「合計」</em>でくらべる', capT: 2.2,
+   svg: `<line x1="120" y1="402" x2="960" y2="402" stroke="${C.ink}" stroke-width="5"/><rect x="180" y="250" width="280" height="150" fill="${C.blue}"/><rect x="620" y="250" width="280" height="150" fill="${C.blue}"/>` + txt(320, 337, '土地の値段', {fs: 34, fg: '#fff'}) + txt(760, 337, '土地の値段', {fs: 34, fg: '#fff'}) + txt(320, 225, '見えている値段', {fs: 28}) + blk(190, '古い家をこわす', 0.5) + blk(130, '地盤を強くする', 0.9) + blk(70, '水道を引く', 1.3) + txt(760, 48, '本当にかかる合計', {fs: 30, fg: C.red, d: 1.7}) + txt(320, 445, '', {})},
+  {d: 5, k: -1, done: 4, cta: 1, chip: '保存用', name: '安い土地のチェック', list: [['5位', '形が細長い・三角'], ['4位', '旗竿地（通路で入る土地）'], ['3位', '前の道がせまい'], ['2位', '高低差がある'], ['1位', 'べつに 工事のお金がかかる', 1]], note: '※よくある例です。安い＝悪い ではありません。土地ごとにちがいます'}
+ ]});
+</script></body></html>

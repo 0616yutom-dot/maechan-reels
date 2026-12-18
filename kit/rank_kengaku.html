@@ -1,0 +1,22 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="rank.css"></head><body>
+<div id="stage"><div id="title"><span id="tg"></span><div id="ln"></div><div id="bg"></div></div><div id="panel"></div><div id="chips"></div><div id="bottom"></div></div>
+<script src="lib.js"></script><script src="rank.js"></script><script>
+// 12/18 ランキング解説型 ①「土地の見学 見落としやすい所 TOP5」34秒
+const NO = (a, b) => `1位は <em>${a}</em>でも <em>${b}</em>でも<br><span class="no">ありません</span>`;
+build({
+ tag: '土地の見学', line: '見落としやすい所', big: 'TOP5', chips: ['5位', '4位', '3位', '2位', '1位'],
+ bottom: '土地は <em>見学のしかた</em>で 差がつく<br>晴れの日だけ見て 決めていませんか？',
+ cta: '<em>保存</em>して 見学の日に見返す<br><small>DMに</small><span class="pill">見学</span><small>と送るだけ @maechan_0616</small>',
+ scenes: [
+  {d: 3, dark: 1, big: NO('日当たり', '広さ'), bigY: 14, svgY: 186, svg: plan({hl: {b3: C.red}, extra: lab(515, 348, '1位 ？', {bg: C.ink, fg: C.yel, fs: 40, d: 0})})},
+  {d: 4.5, k: 0, chip: '5位', name: 'ゴミ置き場の場所', cap: '<em>目の前</em>か、少しはなれているか', svg: plan({hl: {t2: C.hl, t5: '#bcd9f2'}, extra: `<rect x="330" y="184" width="72" height="24" rx="4" fill="${C.green}" stroke="#fff" stroke-width="3"/>` + lab(366, 150, 'ゴミ置き場', {bg: C.green, fs: 26, d: 0.3}) + lab(366, 92, '目の前', {bg: C.red, fs: 28, d: 0.8}) + lab(790, 122, '少しはなれる', {bg: C.blue, fs: 26, d: 1.2})})},
+  {d: 4.5, k: 1, done: 0, chip: '4位', name: '電柱の位置', cap: '<em>車の出し入れ</em>の じゃまにならないか', svg: lot(300, 30, 480, 280) + house(390, 55, 300, 140) + txt(540, 140, '家', {fs: 34, fg: '#fff'}) + roadH(120, 330, 840, 100) + `<circle cx="660" cy="318" r="17" fill="${C.ink}" stroke="#fff" stroke-width="4"/>` + lab(790, 270, '電柱', {fs: 28, d: 0.3}) + car(480, 380, {d: 0.5}) + arrow(480, 345, 480, 240, {c: C.green, d: 0.7}) + arrow(660, 400, 660, 345, {c: C.red, d: 1.0, dash: 1}) + lab(880, 380, '入れる？', {bg: C.red, fs: 26, d: 1.0})},
+  {d: 4.5, k: 2, done: 1, chip: '3位', name: '前の道のはば', cap: 'せまい道は <em>敷地を下げる決まり</em>があることも', svg: narrow('cars', 'すれちがえる？')},
+  {d: 4.5, k: 3, done: 2, chip: '2位', name: 'となりとの高さの差', cap: '<em>壁の古さ・ひび</em>も見る', svg: sideview('高さの差', '土を支える壁')},
+  {d: 2, k: 4, done: 3, dark: 1, big: 'そして <em>1位</em>は…<br><span style="font-size:170px;line-height:230px;color:#ffe23d">？</span>', bigY: 130},
+  {d: 6, k: 4, done: 3, chip: '1位', name: '雨の日と ハザードマップ', cap: '<em>災害の危険</em>をしめす地図。役所のHPで見られる', capT: 1.8,
+   svg: `<ellipse cx="230" cy="95" rx="90" ry="48" fill="#9aa3b0"/><ellipse cx="320" cy="110" rx="80" ry="42" fill="#868f9d"/>` + [180, 230, 280, 330, 380].map((x, i) => `<line x1="${x}" y1="${165 + (i % 2) * 20}" x2="${x - 14}" y2="${205 + (i % 2) * 20}" stroke="${C.blue}" stroke-width="7" stroke-linecap="round"/>`).join('') + roadH(80, 270, 420, 80) + `<ellipse cx="300" cy="310" rx="95" ry="22" fill="#7cc0f0" stroke="#fff" stroke-width="3"/>` + lab(290, 410, '雨の日の水たまり', {bg: C.blue, fs: 28, d: 0.4})
+    + `<g data-d="1.0"><rect x="600" y="30" width="400" height="320" rx="16" fill="#fff" stroke="${C.ink}" stroke-width="5"/><path d="M600 250 C700 220 760 300 1000 260" stroke="#8fc7ee" stroke-width="26" fill="none"/><ellipse cx="700" cy="120" rx="70" ry="48" fill="#ffd84d" opacity=".9"/><ellipse cx="860" cy="150" rx="90" ry="60" fill="#f6a04a" opacity=".85"/><ellipse cx="880" cy="160" rx="42" ry="28" fill="#e2573f" opacity=".9"/><ellipse cx="720" cy="300" rx="60" ry="30" fill="#f6a04a" opacity=".85"/></g>` + lab(800, 410, 'ハザードマップ', {bg: C.red, fs: 30, d: 1.3})},
+  {d: 5, k: -1, done: 4, cta: 1, chip: '保存用', name: '見学の日のチェック', list: [['5位', 'ゴミ置き場の場所'], ['4位', '電柱の位置'], ['3位', '前の道のはば'], ['2位', 'となりとの高さの差'], ['1位', '雨の日と ハザードマップ', 1]], note: '※順位は目安です。大事な所は、土地や暮らし方で変わります'}
+ ]});
+</script></body></html>
