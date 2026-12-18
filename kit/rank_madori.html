@@ -1,0 +1,26 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="rank.css"></head><body>
+<div id="stage"><div id="title"><span id="tg"></span><div id="ln"></div><div id="bg"></div></div><div id="panel"></div><div id="chips"></div><div id="bottom"></div></div>
+<script src="lib.js"></script><script src="rank_madori.dur.js"></script><script src="rank.js"></script><script>
+// 12/18 建築の豆知識③「間取り図の記号」ナレーション入り
+const RM = {LDK: [70, 40, 300, 250, 'LDK'], WIC: [370, 40, 180, 110, 'WIC'], YO: [370, 150, 180, 140, '洋室'], GE: [70, 290, 120, 140, '玄関'], SIC: [190, 290, 90, 140, 'SIC'], PS: [280, 290, 50, 60, 'PS'], UB: [330, 290, 100, 140, '浴室'], S: [430, 290, 120, 140, 'S']};
+function mp(h, q) {
+  let s = '';
+  for (const k in RM) { const [x, y, w, hh, t] = RM[k]; const on = k === h;
+    s += `<rect x="${x}" y="${y}" width="${w}" height="${hh}" fill="${on ? C.hl : '#fff'}" stroke="${C.ink}" stroke-width="5"/><text x="${x + w / 2}" y="${y + hh / 2 + 12}" text-anchor="middle" font-size="${k === 'PS' ? 24 : 34}" fill="${on ? '#fff' : (q && 'WIC SIC PS S'.includes(k) ? C.red : C.ink)}">${t}</text>`; }
+  return s + `<rect x="280" y="350" width="50" height="80" fill="#fff" stroke="${C.ink}" stroke-width="5"/>`;
+}
+const sc = (k, key, chip, name, cap, p) => ({d: 6, k, done: k - 1, chip, name, cap, capT: 2.4, svg: mp(key) + pts(p, 590, p.length === 2 ? 170 : 120)});
+build({
+ tag: '建築の豆知識', line: 'WIC・SIC・PS って何？', big: '間取り図の記号', chips: ['LDK', 'WIC', 'SIC', 'PS', 'S・N'],
+ bottom: '<em>間取り図</em>の アルファベット<br>意味が分かると 見るのが楽しくなる',
+ cta: '<em>保存</em>して 間取り図を見る日に見返す<br><small>DMに</small><span class="pill">記号</span><small>と送るだけ @maechan_0616</small>',
+ scenes: [
+  {d: 4, dark: 1, big: 'この動画は <em>間取り図の記号</em>が<br><span class="no">分かる動画です</span>', bigY: 14, svgY: 186, svg: mp(null, 1) + `<text data-d="0.5" x="815" y="190" text-anchor="middle" font-size="60" fill="#ffe23d">WIC？ SIC？</text><text data-d="1.0" x="815" y="290" text-anchor="middle" font-size="60" fill="#ffe23d">PS？ S？</text>`},
+  sc(0, 'LDK', 'LDK', 'エル・ディー・ケー', '<em>3つがひとつ</em>になった部屋', [['o', 'L＝リビング（居間）'], ['o', 'D＝ダイニング（食事）'], ['o', 'K＝キッチン（台所）']]),
+  sc(1, 'WIC', 'WIC', '服の収納', '<em>歩いて入れる</em> 服の収納', [['o', 'ウォークインクローゼット'], ['o', '歩いて入れる 服の収納']]),
+  sc(2, 'SIC', 'SIC', '靴の収納', '玄関の <em>靴のまま入れる</em>収納', [['o', 'シューズインクローゼット'], ['o', '玄関の 靴の収納']]),
+  sc(3, 'PS', 'PS', '管が通る所', '収納では<em>ありません</em>', [['o', 'パイプスペース'], ['o', '水道などの管が通る所'], ['x', '収納には使えない']]),
+  sc(4, 'S', 'S・N', 'サービスルーム・納戸', '<em>「部屋」には数えない</em>場所', [['o', 'S＝サービスルーム'], ['o', 'N＝納戸（なんど）'], ['x', '「部屋」には数えない場所']]),
+  {d: 5, done: 4, cta: 1, chip: '保存用', name: '間取り図の記号 まとめ', list: [['LDK', '居間・食事・台所'], ['WIC', '歩いて入れる 服の収納'], ['SIC', '玄関の 靴の収納'], ['PS', '水道などの管が通る所'], ['S・N', '「部屋」には数えない場所']], listY: 96, note: '※図面によって書き方がちがうことがあります（WCL・SC など）'}
+ ]});
+</script></body></html>

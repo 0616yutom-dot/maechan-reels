@@ -1,0 +1,32 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="rank.css"></head><body>
+<div id="stage"><div id="title"><span id="tg"></span><div id="ln"></div><div id="bg"></div></div><div id="panel"></div><div id="chips"></div><div id="bottom"></div></div>
+<script src="lib.js"></script><script src="rank_mado.dur.js"></script><script src="rank.js"></script><script>
+// 12/18 建築の豆知識②「窓の種類 5つのちがい」ナレーション入り
+const FR = '#4a4f57', G = '#bfe1f5';
+const fr = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${G}" stroke="${FR}" stroke-width="12"/>`;
+function win(t) {
+  return {
+    hiki: fr(130, 90, 340, 290) + `<line x1="300" y1="90" x2="300" y2="380" stroke="${FR}" stroke-width="12"/>` + arrow(250, 235, 160, 235, {c: C.red}) + arrow(350, 235, 440, 235, {c: C.red}),
+    sube: `<rect x="210" y="70" width="180" height="330" fill="#e9eef2" stroke="${FR}" stroke-width="12"/><polygon points="210,70 390,70 450,360 270,360" fill="${G}" stroke="${FR}" stroke-width="10" opacity=".92"/>` + arrow(330, 390, 430, 420, {c: C.red}),
+    fix: fr(130, 90, 340, 290) + `<line x1="160" y1="350" x2="230" y2="280" stroke="#fff" stroke-width="10" stroke-linecap="round"/><line x1="200" y1="350" x2="250" y2="300" stroke="#fff" stroke-width="10" stroke-linecap="round"/>` + lab(300, 235, '開かない', {bg: C.ink, fs: 30}),
+    age: fr(210, 50, 180, 370) + `<line x1="210" y1="235" x2="390" y2="235" stroke="${FR}" stroke-width="12"/>` + arrow(300, 190, 300, 100, {c: C.red}) + arrow(300, 280, 300, 370, {c: C.red}),
+    taka: `<rect x="100" y="50" width="400" height="372" fill="#f7f3ea" stroke="${C.ink}" stroke-width="5"/>` + fr(150, 85, 300, 70) + `<polygon points="150,155 450,155 380,422 120,422" fill="#ffe9a6" opacity=".6"/><rect x="330" y="350" width="140" height="72" rx="10" fill="#8a8377"/>` + lab(300, 215, '壁の高い所', {bg: C.red, fs: 28})
+  }[t];
+}
+const mini = (t, i) => `<g transform="translate(${40 + i * 205 - 42},120) scale(0.42)"><g data-d="${i * 0.35}">${win(t)}</g></g>`;
+const sc = (k, key, chip, name, cap, p) => ({d: 6, k, done: k - 1, chip, name, cap, capT: 2.2, svg: win(key) + pts(p)});
+build({
+ tag: '建築の豆知識', line: 'ぜんぶ同じにしない', big: '窓の種類', chips: ['引違い', 'すべり', 'FIX', '上げ下げ', '高窓'],
+ bottom: '<em>窓の種類</em>で 暮らしが変わる<br>5つの窓の 良い所・気をつける所',
+ cta: '<em>保存</em>して 家づくりで見返す<br><small>DMに</small><span class="pill">窓</span><small>と送るだけ @maechan_0616</small>',
+ scenes: [
+  {d: 4, dark: 1, big: 'この動画は <em>窓の種類 5つ</em>の<br><span class="no">ちがいが分かる動画です</span>', bigY: 14, svgY: 186, svg: ['hiki', 'sube', 'fix', 'age', 'taka'].map(mini).join('')},
+  sc(0, 'hiki', '①', '引き違い窓', '<em>左右</em>にすべらせて 開ける', [['o', '大きく開けられる'], ['o', '出入りできる大きさも'], ['x', 'すきまが できやすい']]),
+  sc(1, 'sube', '②', 'すべり出し窓', '<em>外に押し出して</em> 開ける', [['o', '風を取りこみやすい'], ['o', '閉めると すきまが少ない'], ['x', '外側のそうじが しにくい']]),
+  sc(2, 'fix', '③', 'FIX（フィックス）窓', '<em>開かない</em>窓。光を入れる', [['o', '光と景色を取りこむ'], ['o', 'すきまが少ない'], ['x', '風は通せない']]),
+  sc(3, 'age', '④', '上げ下げ窓', '<em>上下</em>に動かして 開ける', [['o', '細長い場所につけやすい'], ['x', '大きくは開かない']]),
+  sc(4, 'taka', '⑤', '高窓（たかまど）', '壁の<em>高い所</em>につける窓', [['o', '外から見えにくい'], ['o', '部屋の奥まで光が入る'], ['x', 'そうじ・開け閉めに工夫']]),
+  {d: 6, done: 4, dark: 1, big: '窓は <em>場所ごと</em>に<br><span class="no">えらぶ</span>', bigY: 30, list: [['○', '風を通したい所'], ['○', '光だけ ほしい所'], ['○', '外からの目線が 気になる所']], listY: 240},
+  {d: 5, done: 4, cta: 1, chip: '保存用', name: '窓の種類 まとめ', list: [['引違い', '左右に開ける・大きく開く'], ['すべり', '外に押し出す・風を取りこむ'], ['FIX', '開かない・光を入れる'], ['上げ下げ', '上下に開ける・細長い所に'], ['高窓', '高い所・目線が気にならない']], listY: 96, bw: 180, note: '※一般的な特徴です。メーカー・商品・つけ方で変わります'}
+ ]});
+</script></body></html>
