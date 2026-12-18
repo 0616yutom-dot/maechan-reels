@@ -72,11 +72,11 @@
 
 ## ネタの候補（使ったら消す）
 ### ランキング解説型（12/18 追加。BOSSが送ってくれた参考動画＝ほかの人の13分の解説動画「分譲地 区画 TOP7」の「形」だけ学んだ型。文・絵・順位は写していない）
-- 形：上に固定の題（赤い札＋黄色＋大きな白）／まん中に図のパネル（順位の札＋図＋ひと言）／下に固定のひと言／0秒で「1位は ◯◯でも ◯◯でも ありません」／5位→2位→「1位は…？」→1位→保存用の一覧。32〜34秒。作り方は `kit/rank.js`（見本 `kit/rank_kengaku.html`・音 `kit/audio_rank.py`）。数字は出していない（出すときは公式を2つ確かめる）。
+- 形：上に固定の題（赤い札＋黄色＋大きな白）／まん中に図のパネル（順位の札＋図＋ひと言）／下に固定のひと言／0秒で「1位は ◯◯でも ◯◯でも ありません」／5位→2位→「1位は…？」→1位→保存用の一覧。37〜45秒。作り方は `kit/rank.js`（見本 `kit/rank_kengaku.html`・音 `kit/audio_rank.py`）。**12/18 BOSS指示「解説をナレーションで読ませて」→ 声を入れた**：`python3 kit/narr.py <名前>`（kit の中で実行）で声と場面の秒数（`rank_<名前>.dur.js`）を作り、表示された CUTS を `audio_rank.py` と `capture.py` に渡し、音楽0.6＋声1.25で合わせる。声は Open JTalk の「Mei」（機械っぽい声。`pip install pyopenjtalk-plus`。投稿文に「音声：Open JTalk（HTS Voice "Mei" © 名古屋工業大学）」と必ず書く＝使う条件）。読みまちがい（東道路→トードーロ など）は原稿をひらがなにして直し、表示される読みを毎回確かめる。数字は出していない（出すときは公式を2つ確かめる）。
 - **完成・未投稿（BOSSの確認待ち。OKが出たらリールの日に出す）**：
-  - `videos/stock_rank-kengaku.mp4`「土地の見学 見落としやすい所 TOP5」34秒・合言葉「見学」・投稿文 `log/captions/stock_rank-kengaku.md`
-  - `videos/stock_rank-yasui.mp4`「安い土地 よくある理由 TOP5」34秒・合言葉「土地」・投稿文 `log/captions/stock_rank-yasui.md`
-  - `videos/stock_rank-muki.mp4`「南道路じゃないとダメ？ 道路の向き」32.5秒・合言葉「向き」・投稿文 `log/captions/stock_rank-muki.md`
+  - `videos/stock_rank-kengaku.mp4`「土地の見学 見落としやすい所 TOP5」39.8秒・ナレーション入り・合言葉「見学」・投稿文 `log/captions/stock_rank-kengaku.md`
+  - `videos/stock_rank-yasui.mp4`「安い土地 よくある理由 TOP5」45.4秒・ナレーション入り・合言葉「土地」・投稿文 `log/captions/stock_rank-yasui.md`
+  - `videos/stock_rank-muki.mp4`「南道路じゃないとダメ？ 道路の向き」37.3秒・ナレーション入り・合言葉「向き」・投稿文 `log/captions/stock_rank-muki.md`
 - 次の案：角地は本当にいい？／土地の契約の前に聞くこと TOP5／建築条件付き土地（建てる会社が決まっている土地）の見方／土地＋建物の予算の分け方
 
 ### 早見表型のネタ（11/29 追加。BOSSの伸びた過去リール＝14.3万回・10万回の形。README の★★を見る。リールの日はここから優先）

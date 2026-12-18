@@ -46,6 +46,7 @@ function build(DT) {
   $('chips').innerHTML = DT.chips.map(c => `<i>${c}</i>`).join('');
   let a = 0;
   DT.scenes.forEach((s, i) => {
+    if (window.DUR && window.DUR[i]) s.d = window.DUR[i];   // ナレーションの長さに合わせた秒数（rank_◯◯.dur.js）
     const el = document.createElement('section'); if (s.dark) el.className = 'dk';
     let h = '';
     if (s.chip) h += `<div class="hd" data-d="0"><b>${s.chip}</b><span>${s.name}</span></div>`;
