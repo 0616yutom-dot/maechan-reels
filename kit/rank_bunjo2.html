@@ -1,0 +1,23 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="rank.css"></head><body>
+<div id="stage"><div id="title"><span id="tg"></span><div id="ln"></div><div id="bg"></div></div><div id="panel"></div><div id="chips"></div><div id="bottom"></div></div>
+<script src="lib.js"></script><script src="rank_bunjo2.dur.js"></script><script src="rank.js"></script><script>
+// 12/18 分譲地「売れる順」を3回に分けた版（BOSS指示：67秒は長いので分ける）。図は上が北。上の列＝南道路、下の列＝北道路、t1・b1＝角地、e＝いちばん奥
+const q = (id, d) => { const [x, y] = lc(id); return `<g data-d="${d}"><circle cx="${x}" cy="${y}" r="44" fill="#22262e" stroke="#fff" stroke-width="5"/><text x="${x}" y="${y + 20}" text-anchor="middle" font-size="56" fill="#ffe23d">？</text></g>`; };
+const num = (id, n, d, bg) => { const [x, y] = lc(id); return `<g data-d="${d}"><circle cx="${x}" cy="${y}" r="38" fill="${bg}" stroke="#fff" stroke-width="5"/><text x="${x}" y="${y + 17}" text-anchor="middle" font-size="48" fill="#fff">${n}</text></g>`; };
+const all = (ids, f) => ids.map(f).join('');
+const T = ['t2', 't3', 't4', 't5'], B = ['b2', 'b3', 'b4', 'b5'];
+const hl = (ids, c) => Object.fromEntries(ids.map(i => [i, c]));
+const gomi = `<rect x="476" y="184" width="72" height="24" rx="4" fill="${C.green}" stroke="#fff" stroke-width="3"/>` + lab(512, 150, 'ゴミ置き場', {bg: C.green, fs: 26, d: 0.3});
+const CTA = t => `<em>フォロー</em>して ${t}<br><small>DMに</small><span class="pill">分譲地</span><small>と送るだけ @maechan_0616</small>`;
+build({
+ tag: '分譲地 その2', line: '残りやすい区画と理由', big: '売れる順', chips: ['北道路', 'ゴミ前', '奥'],
+ bottom: '<em>分譲地</em> どの区画が残る？<br>その2：残りやすい区画と その理由',
+ cta: CTA('その3を待つ'),
+ scenes: [
+  {d: 5, dark: 1, big: 'この動画は <em>分譲地で残る区画</em>と<br><span class="no">その理由が分かる動画です</span>', bigY: 14, svgY: 186, svg: plan({extra: q('b3', 0) + q('t3', 0.6) + q('e', 1.2)})},
+  {d: 7, k: 0, chip: '残りやすい①', name: '北道路の区画', cap: 'リビングと庭が <em>道の反対側</em>になる', capT: 2.6, svg: plan({hl: hl(B, '#bcd9f2'), extra: lab(588, 347, '日当たりが心配に見える', {bg: C.blue, fs: 28, d: 0.6}) + sun(960, 400, {d: 0.3})})},
+  {d: 5, k: 1, done: 0, chip: '残りやすい②', name: 'ゴミ置き場の前', cap: '<em>におい・カラス・人の出入り</em>が気になる', capT: 1.6, svg: plan({hl: {t3: C.hl}, extra: gomi + lab(512, 92, '目の前', {bg: C.red, fs: 28, d: 0.8})})},
+  {d: 6, k: 2, done: 1, chip: '残りやすい③', name: 'いちばん奥の区画', cap: '<em>車の出し入れ</em>に 少し手間がかかる', capT: 2.2, svg: plan({hl: {e: C.hl}, extra: car(250, 235, {d: 0.3}) + arrow(310, 235, 850, 235, {c: C.yel, d: 0.6, dash: 1}) + lab(960, 385, 'いちばん奥', {bg: C.red, fs: 26, d: 1.0})})},
+  {d: 5, done: 2, cta: 1, dark: 1, big: 'でも <em>残った区画＝悪い土地</em><br><span class="no">ではありません</span>', bigY: 30, list: [['次回', '残った区画が ねらい目になる理由']], listY: 250, bw: 130, note: '※よくある傾向です。分譲地・値段のつけ方・地域で変わります'}
+ ]});
+</script></body></html>
