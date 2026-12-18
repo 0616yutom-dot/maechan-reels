@@ -77,6 +77,7 @@
   - `videos/stock_rank-kengaku.mp4`「土地の見学 見落としやすい所 TOP5」39.8秒・ナレーション入り・合言葉「見学」・投稿文 `log/captions/stock_rank-kengaku.md`
   - `videos/stock_rank-yasui.mp4`「安い土地 よくある理由 TOP5」45.4秒・ナレーション入り・合言葉「土地」・投稿文 `log/captions/stock_rank-yasui.md`
   - `videos/stock_rank-muki.mp4`「南道路じゃないとダメ？ 道路の向き」37.3秒・ナレーション入り・合言葉「向き」・投稿文 `log/captions/stock_rank-muki.md`
+  - `videos/stock_rank-bunjo.mp4`「分譲地 人気の区画・残る区画 売れる順」66.9秒・ナレーション入り・合言葉「分譲地」・投稿文 `log/captions/stock_rank-bunjo.md`（12/18 BOSS指示：分譲地の動画に／どの土地が人気か・なぜ人気がないか・どこから売れるか／**0秒で「この動画は ◯◯が分かる動画です」と言って引きつける**＝この型の決まりにする。売れる順は一般的な傾向として書いた。BOSSの実感とちがえば直す）
 - 次の案：角地は本当にいい？／土地の契約の前に聞くこと TOP5／建築条件付き土地（建てる会社が決まっている土地）の見方／土地＋建物の予算の分け方
 
 ### 早見表型のネタ（11/29 追加。BOSSの伸びた過去リール＝14.3万回・10万回の形。README の★★を見る。リールの日はここから優先）

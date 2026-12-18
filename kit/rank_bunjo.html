@@ -1,0 +1,27 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="rank.css"></head><body>
+<div id="stage"><div id="title"><span id="tg"></span><div id="ln"></div><div id="bg"></div></div><div id="panel"></div><div id="chips"></div><div id="bottom"></div></div>
+<script src="lib.js"></script><script src="rank_bunjo.dur.js"></script><script src="rank.js"></script><script>
+// 12/18 ランキング解説型 ④「分譲地 人気の区画・残る区画 売れる順」ナレーション入り。0秒で「この動画は ◯◯が分かる動画です」と言う（BOSS指示）
+// 図は上が北。上の列（t1〜t5）＝南道路、下の列（b1〜b5）＝北道路、t1・b1＝角地、e＝いちばん奥
+const q = (id, d) => { const [x, y] = lc(id); return `<g data-d="${d}"><circle cx="${x}" cy="${y}" r="44" fill="#22262e" stroke="#fff" stroke-width="5"/><text x="${x}" y="${y + 20}" text-anchor="middle" font-size="56" fill="#ffe23d">？</text></g>`; };
+const num = (id, n, d, bg) => { const [x, y] = lc(id); return `<g data-d="${d}"><circle cx="${x}" cy="${y}" r="38" fill="${bg}" stroke="#fff" stroke-width="5"/><text x="${x}" y="${y + 17}" text-anchor="middle" font-size="48" fill="#fff">${n}</text></g>`; };
+const all = (ids, f) => ids.map(f).join('');
+const T = ['t2', 't3', 't4', 't5'], B = ['b2', 'b3', 'b4', 'b5'];
+const hl = (ids, c) => Object.fromEntries(ids.map(i => [i, c]));
+build({
+ tag: '分譲地', line: '人気の区画・残る区画', big: '売れる順', chips: ['角地', '南道路', '北道路', 'ゴミ前', '奥'],
+ bottom: '<em>分譲地</em> どの区画から売れる？<br>人気の区画・残る区画と その理由',
+ cta: '<em>保存</em>して 分譲地を見る日に見返す<br><small>DMに</small><span class="pill">分譲地</span><small>と送るだけ @maechan_0616</small>',
+ scenes: [
+  {d: 5, dark: 1, big: 'この動画は <em>分譲地の「売れる順」</em>が<br><span class="no">分かる動画です</span>', bigY: 14, svgY: 186, svg: plan({extra: q('t1', 0) + q('t4', 0.6) + q('b3', 1.2) + q('e', 1.8)})},
+  {d: 4, chip: '目次', name: 'この動画で分かること', list: [['①', '先に売れやすい区画'], ['②', '残りやすい区画と その理由'], ['③', '残った区画は ダメなのか']], listY: 150},
+  {d: 5, k: 0, chip: '人気①', name: '角地（かどち）', cap: '明るく <em>開放感</em>がある。車も入れやすい', capT: 1.6, svg: plan({hl: hl(['t1', 'b1'], C.hl), extra: lab(330, 122, '2つの道に面する', {bg: C.red, fs: 28, d: 0.5}) + arrow(95, 122, 150, 122, {c: C.yel, d: 0.9}) + arrow(220, 235, 220, 200, {c: C.yel, d: 0.9})})},
+  {d: 5, k: 1, done: 0, chip: '人気②', name: '南道路の区画', cap: 'リビングに <em>日が入りやすい</em>', capT: 1.6, svg: plan({hl: hl(['t1', ...T], '#f7c24d'), extra: sun(960, 400, {d: 0.3}) + lab(515, 122, '南側が道', {bg: C.red, fs: 30, d: 0.6}) + all(T, i => arrow(lc(i)[0], 232, lc(i)[0], 185, {c: '#ffc21a', d: 1.0}))})},
+  {d: 6, done: 1, chip: '売れる順', name: 'よくある流れ', cap: '<em>角地 → 南道路 → 北道路 → 奥</em> の流れが多い', capT: 2.4, svg: plan({hl: {...hl(['t1', 'b1'], C.hl), ...hl(T, '#f7c24d'), ...hl(B, '#bcd9f2')}, extra: num('t1', 1, 0.3, C.red) + num('b1', 1, 0.3, C.red) + all(T, i => num(i, 2, 0.9, '#d98a00')) + all(B, i => num(i, 3, 1.5, C.blue)) + num('e', 4, 2.1, C.ink)})},
+  {d: 7, k: 2, done: 1, chip: '残りやすい①', name: '北道路の区画', cap: 'でも <em>南に庭</em>を取りやすく 値段はおさえめのことも', capT: 3.6, svg: plan({hl: hl(B, '#bcd9f2'), extra: lab(588, 347, '日当たりが心配に見える', {bg: C.blue, fs: 28, d: 0.6}) + sun(960, 400, {d: 0.3})})},
+  {d: 5, k: 3, done: 2, chip: '残りやすい②', name: 'ゴミ置き場の前', cap: '<em>におい・カラス・人の出入り</em>が気になる', capT: 1.6, svg: plan({hl: {t3: C.hl}, extra: `<rect x="476" y="184" width="72" height="24" rx="4" fill="${C.green}" stroke="#fff" stroke-width="3"/>` + lab(512, 150, 'ゴミ置き場', {bg: C.green, fs: 26, d: 0.3}) + lab(512, 92, '目の前', {bg: C.red, fs: 28, d: 0.8})})},
+  {d: 6, k: 4, done: 3, chip: '残りやすい③', name: 'いちばん奥の区画', cap: '<em>車の出し入れ</em>に 少し手間。そのかわり静か', capT: 2.2, svg: plan({hl: {e: C.hl}, extra: car(250, 235, {d: 0.3}) + arrow(310, 235, 850, 235, {c: C.yel, d: 0.6, dash: 1}) + lab(960, 385, 'いちばん奥', {bg: C.red, fs: 26, d: 1.0})})},
+  {d: 7, done: 4, dark: 1, big: '<em>残った区画＝悪い土地</em><br><span class="no">ではありません</span>', bigY: 30, list: [['○', '値段がおさえめのことが多い'], ['○', '残る理由が 自分に関係ないことも'], ['○', '暮らし方に合えば ねらい目']], listY: 240},
+  {d: 5, done: 4, cta: 1, chip: '保存用', name: '分譲地の区画 まとめ', list: [['人気', '角地・南道路の区画'], ['残る', '北道路・ゴミ置き場の前・奥'], ['見方', '残る理由が 自分に関係あるか']], listY: 130, note: '※よくある傾向です。分譲地・値段のつけ方・地域で変わります'}
+ ]});
+</script></body></html>

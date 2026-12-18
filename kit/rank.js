@@ -53,7 +53,7 @@ function build(DT) {
     if (s.sub) h += `<div class="sub">${s.sub}</div>`;
     if (s.big) h += `<div class="big" style="top:${s.bigY ?? 96}px" data-d="0">${s.big}</div>`;
     if (s.svg) h += `<svg class="dg" viewBox="0 0 1080 470" style="top:${s.svgY ?? 96}px">${s.svg}</svg>`;
-    if (s.list) h += `<div class="list">${s.list.map((r, k) => `<div data-d="${0.15 + k * 0.28}"${r[2] ? ' class="top"' : ''}><b>${r[0]}</b><span>${r[1]}</span></div>`).join('')}</div>`;
+    if (s.list) h += `<div class="list" style="top:${s.listY ?? 100}px">${s.list.map((r, k) => `<div data-d="${0.15 + k * 0.28}"${r[2] ? ' class="top"' : ''}><b>${r[0]}</b><span>${r[1]}</span></div>`).join('')}</div>`;
     if (s.cap) h += `<div class="cap" data-d="${s.capT ?? 1.2}"><span>${s.cap}</span></div>`;
     if (s.note) h += `<div class="note">${s.note}</div>`;
     el.innerHTML = h; $('panel').appendChild(el);
