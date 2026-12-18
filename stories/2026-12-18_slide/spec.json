@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"kitchen_front","dark":0.2,"label":"ROOM TOUR 12.18","title":["3枚で見る","木の天井の下"],"sub":"タップして見てください →","sub2":"まずは 木の天井 →"},
+ {"type":"photo","photo":"kitchen_pro_b","label":"01","title":["木の天井"],"sub":"キッチンの上 ・ 次は キッチン →"},
+ {"type":"photo","photo":"ldk_pro_b","label":"02","title":["キッチン"],"sub":"リビングから"},
+ {"type":"photo","photo":"kitchen_table","label":"03","title":["テーブル"],"sub":"キッチンのよこ"},
+ {"type":"text","photo":"clock","dark":0.55,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["35年ローンと50年ローン","『毎月の返済額』の早見表","住宅ローン早見表 その11","人気の『35年と50年』の つづきです"]}
+]
