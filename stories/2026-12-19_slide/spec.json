@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"sky","dark":0.2,"label":"ROOM TOUR 12.19","title":["3枚で見る","わが家の外まわり"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"olive_z","label":"01","title":["オリーブ"],"sub":"グレーの壁の前 ・ 次は ルーバー →"},
+ {"type":"photo","photo":"louver","label":"02","title":["木のルーバー"],"sub":"床に落ちる影"},
+ {"type":"photo","photo":"steps_z","label":"03","title":["外の階段"],"sub":"タイルの段"},
+ {"type":"text","photo":"wall_angle","dark":0.55,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["40年ローンと50年ローン","『毎月の返済額』の早見表","住宅ローン早見表 その12","『35年と50年』は プロフィールから"]}
+]
