@@ -1,0 +1,9 @@
+[
+ {"type":"cover","photo":"kitchen_pro","yoff":0.1,"dark":0.28,"label":"わが家の木目の天井を公開","title":["天井は、","白？ 木？"],"sub":"スワイプして見てください →"},
+ {"type":"photo","photo":"ceiling_wood","yoff":0.2,"label":"01  キッチンの上","title":["木目の天井"],"sub":"小さなあかりが ならびます"},
+ {"type":"photo","photo":"dining_low","yoff":0.25,"label":"02  ダイニングから","title":["下から見ると"],"sub":"木目は一部だけ。まわりは白"},
+ {"type":"photo","photo":"ldk_low_p","yoff":0.1,"label":"03  吹き抜け","title":["高い所は 白"],"sub":"白い天井に 黒いファン"},
+ {"type":"text","photo":"tv_low","dark":0.72,"label":"くらべると","title":["白？ 木目？"],"lines":["白：部屋が明るく広く見えやすい","木目：そこに目が行く","どちらが正解、はありません"]},
+ {"type":"text","photo":"fan2","dark":0.68,"label":"QUESTION","title":["あなたは","どっち？"],"lines":["白派？ 木派？","コメントで教えてください"]},
+ {"type":"cta","photo":"ldk_pro","title":["あとで見返せるよう","保存してください"],"word":"天井","note":"住宅ローン早見表 その1〜12は プロフィールから","note2":"その13は あす月曜20時"}
+]
