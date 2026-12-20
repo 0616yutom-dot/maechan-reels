@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"roof_pro","dark":0.2,"label":"ROOM TOUR 12.20","title":["3枚で見る","わが家の屋上"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"roof_tap_z","label":"01","title":["外の水栓"],"sub":"グレーの壁 ・ 次は いすとテーブル →"},
+ {"type":"photo","photo":"roof_chairs_z","label":"02","title":["いすとテーブル"],"sub":"木の床の上"},
+ {"type":"photo","photo":"roof_grass_z","label":"03","title":["芝"],"sub":"夕ぐれの屋上"},
+ {"type":"text","photo":"stairs_view","dark":0.55,"label":"TONIGHT","title":["今夜20時","写真を公開"],"lines":["天井は 白？ 木？","わが家の木の天井を公開","早見表 その12（40年と50年）が","いま見られています → プロフィール"]}
+]
