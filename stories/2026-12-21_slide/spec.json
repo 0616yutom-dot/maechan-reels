@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"tv_low","dark":0.2,"label":"ROOM TOUR 12.21","title":["3枚で見る","テレビのまわり"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"tv_z","label":"01","title":["テレビ"],"sub":"壁かけ ・ 次は 石目の壁 →"},
+ {"type":"photo","photo":"tvwall_z","label":"02","title":["石目の壁"],"sub":"上から照らすあかり"},
+ {"type":"photo","photo":"living_tv","label":"03","title":["ソファ"],"sub":"テレビの前"},
+ {"type":"text","photo":"pendant","dark":0.55,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["35年ローンと50年ローン","『毎月の返済額』の早見表","住宅ローン早見表 その13","その1〜12は プロフィールから"]}
+]
