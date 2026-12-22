@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"ldk_tall","dark":0.2,"yoff":0.0,"label":"ROOM TOUR 12.22","title":["3枚で見る","吹き抜けの上"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"fan_z","label":"01","title":["天井のファン"],"sub":"吹き抜けの上 ・ 次は はり →"},
+ {"type":"photo","photo":"hari_z","label":"02","title":["白い はり"],"sub":"吹き抜けを わたる"},
+ {"type":"photo","photo":"kabe_akari_z","label":"03","title":["壁のあかり"],"sub":"石目の壁の 上から"},
+ {"type":"text","photo":"clock_gold","dark":0.55,"label":"TONIGHT","title":["今夜20時","写真を公開"],"lines":["床は 木の色？ 石の色？","わが家の床を公開","早見表 その13 が 15時間で","1万人に届きました → プロフィール"]}
+]
