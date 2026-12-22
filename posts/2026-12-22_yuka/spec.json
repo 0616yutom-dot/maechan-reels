@@ -1,0 +1,9 @@
+[
+ {"type":"cover","photo":"ldk_day","yoff":0.75,"dark":0.22,"label":"わが家の床を公開","title":["床は、","木の色？ 石の色？"],"sub":"スワイプして見てください →"},
+ {"type":"photo","photo":"ldk_stairs","yoff":0.8,"label":"01  リビング","title":["石のもようの床"],"sub":"明るい灰色の床です"},
+ {"type":"photo","photo":"laundry","yoff":0.9,"label":"02  おふろの前の部屋","title":["ここも 石のもよう"],"sub":"リビングより 少し こい色です"},
+ {"type":"photo","photo":"stairs","yoff":0.7,"label":"03  階段","title":["板は 木の色"],"sub":"床は石のもよう、階段は木の色"},
+ {"type":"text","photo":"living_sofa","dark":0.72,"label":"くらべると","title":["木の色？ 石の色？"],"lines":["木の色：あたたかく見えやすい","石の色：すっきり見えやすい","どちらが正解、はありません"]},
+ {"type":"text","photo":"above_sofa","dark":0.68,"label":"QUESTION","title":["あなたは","どっち？"],"lines":["木の色派？ 石の色派？","コメントで教えてください"]},
+ {"type":"cta","photo":"ldk_wide","title":["あとで見返せるよう","保存してください"],"word":"床","note":"住宅ローン早見表 その1〜13は プロフィールから","note2":"その14は あす水曜20時"}
+]
