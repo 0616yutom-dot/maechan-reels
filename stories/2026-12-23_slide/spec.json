@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"pan_kitchen_pro","xoff":0.0,"dark":0.2,"label":"ROOM TOUR 12.23","title":["3枚で見る","キッチンの手元"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"sink_z","label":"01","title":["水栓とシンク"],"sub":"キッチンの手元 ・ 次は 青いタイル →"},
+ {"type":"photo","photo":"bluetile_z","label":"02","title":["青いタイル"],"sub":"キッチンの奥の壁"},
+ {"type":"photo","photo":"stove_z","label":"03","title":["コンロ"],"sub":"レンジフードの下"},
+ {"type":"text","photo":"ceiling_wood","dark":0.55,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["40年ローンと50年ローン","『毎月の返済額』の早見表","住宅ローン早見表 その14","その1〜13は プロフィールから"]}
+]
