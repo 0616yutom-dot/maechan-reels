@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"ldk_above","dark":0.2,"label":"ROOM TOUR 12.24","title":["3枚で見る","2階からのながめ"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"kitchen_above_z","label":"01","title":["キッチン"],"sub":"2階から見下ろす ・ 次は ソファ →"},
+ {"type":"photo","photo":"above_sofa","label":"02","title":["ソファ"],"sub":"吹き抜けの窓の下"},
+ {"type":"photo","photo":"dining_above_z","label":"03","title":["ダイニングテーブル"],"sub":"キッチンのとなり"},
+ {"type":"text","photo":"wall_angle","dark":0.55,"label":"TONIGHT","title":["今夜20時","写真を公開"],"lines":["玄関の外に 目かくしは","あり？ なし？","わが家の玄関まわりを公開","早見表 その15 は あす金曜20時"]}
+]
