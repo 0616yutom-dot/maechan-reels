@@ -1,0 +1,9 @@
+[
+ {"type":"cover","photo":"louver","yoff":0.25,"dark":0.34,"label":"わが家の玄関まわりを公開","title":["玄関の外に","目かくしは","あり？ なし？"],"sub":"スワイプして見てください →"},
+ {"type":"photo","photo":"door_shadow","yoff":0.3,"label":"01  玄関ドア","title":["しま模様の影"],"sub":"目かくしのすき間から 光が入ります"},
+ {"type":"photo","photo":"steps_z","yoff":0.2,"label":"02  外の階段","title":["階段にも しま模様"],"sub":"日が当たると 影がのびます"},
+ {"type":"photo","photo":"olive_z","yoff":0.5,"label":"03  壁の前","title":["オリーブの木"],"sub":"石のもようの壁に 緑の葉"},
+ {"type":"text","photo":"steps","dark":0.72,"label":"くらべると","title":["あり？ なし？"],"lines":["あり：外からの目線を さえぎりやすい","なし：明るく 広く見えやすい","どちらが正解、はありません"]},
+ {"type":"text","photo":"sky","dark":0.68,"label":"QUESTION","title":["あなたは","どっち？"],"lines":["目かくし あり派？ なし派？","コメントで教えてください"]},
+ {"type":"cta","photo":"olive","title":["あとで見返せるよう","保存してください"],"word":"玄関","note":"住宅ローン早見表 その1〜14は プロフィールから","note2":"その15は あす金曜20時"}
+]
