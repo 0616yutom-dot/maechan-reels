@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"dining_low","dark":0.2,"label":"ROOM TOUR 12.26","title":["3枚で見る","ダイニング"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"table_z","label":"01","title":["テーブル"],"sub":"ダイニング ・ 次は 木の天井 →"},
+ {"type":"photo","photo":"dining_ceiling_z","label":"02","title":["木の下がり天井"],"sub":"ダイニングの上のあかり"},
+ {"type":"photo","photo":"chair_z","label":"03","title":["いす"],"sub":"テーブルの横"},
+ {"type":"text","photo":"tile_dark","dark":0.55,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["分譲地 先に売れる区画は","どこ？","角地？ 南道路？","今夜20時に見てください"]}
+]
