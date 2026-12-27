@@ -1,0 +1,9 @@
+[
+ {"type":"cover","photo":"stairs","yoff":0.3,"dark":0.3,"label":"わが家の階段を公開","title":["階段の手すりは","見せる？","かくす？"],"sub":"スワイプして見てください →"},
+ {"type":"photo","photo":"stairs_rail_z","yoff":0.2,"label":"01  手すり","title":["黒いわくの手すり"],"sub":"板のむこうが すけて見えます"},
+ {"type":"photo","photo":"stairs_step_z","yoff":0.3,"label":"02  段","title":["板と板のあいだ"],"sub":"段のあいだも あいています"},
+ {"type":"photo","photo":"stairs_view","yoff":0.4,"label":"03  のぼる途中","title":["手すりごしのながめ"],"sub":"リビングとキッチンが見えます"},
+ {"type":"text","photo":"ldk_stairs","dark":0.72,"label":"くらべると","title":["見せる？ かくす？"],"lines":["見せる：むこうが見えて 広く見えやすい","かくす：壁でかこむと 落ち着きやすい","どちらが正解、はありません"]},
+ {"type":"text","photo":"hari_z","dark":0.68,"label":"QUESTION","title":["あなたは","どっち？"],"lines":["手すり 見せる派？ かくす派？","コメントで教えてください"]},
+ {"type":"cta","photo":"ldk_stairs_low","title":["あとで見返せるよう","保存してください"],"word":"手すり","note":"住宅ローン早見表 その1〜15は プロフィールから","note2":"あす月曜20時 分譲地 その2"}
+]
