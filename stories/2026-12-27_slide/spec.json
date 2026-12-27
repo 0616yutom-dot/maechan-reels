@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"toilet_b","dark":0.2,"label":"ROOM TOUR 12.27","title":["3枚で見る","トイレ"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"toilet_sink_z","label":"01","title":["手洗い"],"sub":"トイレ ・ 次は あかり →"},
+ {"type":"photo","photo":"toilet_light_z","label":"02","title":["ペンダントライト"],"sub":"壁にうつる 光のもよう"},
+ {"type":"photo","photo":"toilet_wall_z","label":"03","title":["波もようの壁"],"sub":"手洗いの上"},
+ {"type":"text","photo":"door_shadow","dark":0.55,"label":"TONIGHT","title":["今夜20時","写真を公開"],"lines":["階段の手すりは","見せる？ かくす？","わが家の階段を公開","あす月曜20時 分譲地 その2"]}
+]
