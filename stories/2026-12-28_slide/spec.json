@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"washroom","dark":0.2,"label":"ROOM TOUR 12.28","title":["3枚で見る","洗面台"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"wash_bowl_z","label":"01","title":["洗面ボウル"],"sub":"洗面台 ・ 次は タイルの壁 →"},
+ {"type":"photo","photo":"wash_tilewall_z","label":"02","title":["タイルの壁"],"sub":"鏡の上の あかり"},
+ {"type":"photo","photo":"wash_bar_z","label":"03","title":["タオルかけ"],"sub":"鏡の横"},
+ {"type":"text","photo":"laundry","dark":0.55,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["分譲地 その2","残りやすい区画は どこ？","北道路？ 奥の区画？","今夜20時に見てください"]}
+]
