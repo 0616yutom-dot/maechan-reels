@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"corridor","dark":0.2,"label":"ROOM TOUR 12.29","title":["3枚で見る","脱衣所"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"laundry_bar_z","label":"01","title":["物干しのバー"],"sub":"脱衣所 ・ 次は 木のカウンター →"},
+ {"type":"photo","photo":"laundry_z","label":"02","title":["木のカウンター"],"sub":"物干しのバーの下"},
+ {"type":"photo","photo":"laundry_bath_z","label":"03","title":["浴室の入口"],"sub":"カウンターのとなり"},
+ {"type":"text","photo":"wic","dark":0.55,"label":"TONIGHT","title":["今夜20時","写真を公開"],"lines":["屋上で見る 3つの物","わが家の屋上を公開","今夜20時に見てください"]}
+]
