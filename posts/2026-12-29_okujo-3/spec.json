@@ -1,0 +1,9 @@
+[
+ {"type":"cover","photo":"roof_pro","yoff":0.5,"dark":0.25,"label":"わが家の屋上を公開","title":["屋上で見る","3つの物"],"sub":"スワイプして見てください →"},
+ {"type":"photo","photo":"roof_chairs_z","yoff":0.3,"label":"01  いすとテーブル","title":["いすとテーブル"],"sub":"屋根の下に 置いています"},
+ {"type":"photo","photo":"roof_grass_z","yoff":0.6,"label":"02  足もと","title":["木の床と芝"],"sub":"足もとは 木の床と みどりの芝"},
+ {"type":"photo","photo":"roof_tap_z","yoff":0.4,"label":"03  外の水栓","title":["壁の水栓"],"sub":"水栓＝水道のじゃ口のことです"},
+ {"type":"text","photo":"roof_day","dark":0.72,"label":"くらべると","title":["どっちを使う？"],"lines":["いすとテーブル：外で すわれる","外の水栓：そうじや 水やりに","どちらが正解、はありません"]},
+ {"type":"text","photo":"sky","dark":0.68,"label":"QUESTION","title":["あなたなら","どっち？"],"lines":["屋上で いちばん使うのは？","いすとテーブル派？ 水栓派？","コメントで教えてください"]},
+ {"type":"cta","photo":"pan_roof_pro","xoff":0.5,"title":["あとで見返せるよう","保存してください"],"word":"屋上","note":"住宅ローン早見表 その1〜15は プロフィールから","note2":"あす水曜20時 分譲地 その3"}
+]
