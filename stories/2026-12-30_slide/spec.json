@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"stairs_view","dark":0.2,"label":"ROOM TOUR 12.30","title":["3枚で見る","階段の上"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"glassrail_z","label":"01","title":["ガラスの手すり"],"sub":"階段の上 ・ 次は ねこ →"},
+ {"type":"photo","photo":"cat_z","label":"02","title":["ねこ"],"sub":"階段の踏み板の上"},
+ {"type":"photo","photo":"stairs_fan_z","label":"03","title":["天井のファン"],"sub":"吹き抜けの天井"},
+ {"type":"text","photo":"stripes","dark":0.55,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["分譲地 その3","残った区画は ねらい目？","今夜20時に見てください"]}
+]
