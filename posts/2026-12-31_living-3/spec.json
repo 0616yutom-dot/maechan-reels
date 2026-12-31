@@ -1,0 +1,9 @@
+[
+ {"type":"cover","photo":"ldk_pro_b","yoff":0.55,"dark":0.25,"label":"わが家のリビングを公開","title":["リビングで見る","3つの物"],"sub":"スワイプして見てください →"},
+ {"type":"photo","photo":"living_sofa","yoff":0.75,"label":"01  ソファ","title":["ソファ"],"sub":"テレビの壁に向けて 置いています"},
+ {"type":"photo","photo":"tv_z","yoff":0.2,"label":"02  テレビの壁","title":["テレビの壁"],"sub":"石の柄の壁に テレビを掛けています"},
+ {"type":"photo","photo":"above_sofa","yoff":0.1,"label":"03  吹き抜けの窓","title":["吹き抜けの窓"],"sub":"2階から見ると 床に日が入ります"},
+ {"type":"text","photo":"living_tv","dark":0.72,"label":"くらべると","title":["どこを見る？"],"lines":["ソファ：すわって くつろぐ場所","テレビの壁：すわると 目に入る壁","どちらが正解、はありません"]},
+ {"type":"text","photo":"fukinuke_day2","dark":0.68,"label":"QUESTION","title":["あなたなら","どっち？"],"lines":["リビングで 先に決めるのは？","ソファ派？ テレビの壁派？","コメントで教えてください"]},
+ {"type":"cta","photo":"pan_ldk_pro","xoff":0.5,"title":["あとで見返せるよう","保存してください"],"word":"リビング","note":"住宅ローン早見表 その1〜15は プロフィールから","note2":"あす金曜20時 早見表 その16"}
+]
