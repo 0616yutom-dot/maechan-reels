@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"kitchen_pro_b","dark":0.2,"label":"ROOM TOUR 12.31","title":["3枚で見る","キッチンの奥"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"kdoor_z","label":"01","title":["半透明の引き戸"],"sub":"キッチンの奥 ・ 次は 壁のあかり →"},
+ {"type":"photo","photo":"kwalllight_z","label":"02","title":["壁のあかり"],"sub":"青いタイルの上"},
+ {"type":"photo","photo":"kshelf_z","label":"03","title":["レンジフードのたな"],"sub":"コンロの上"},
+ {"type":"text","photo":"blue_tile","dark":0.55,"label":"TONIGHT","title":["今夜20時","写真を公開"],"lines":["リビングで見る 3つの物","わが家のリビングを公開","今夜20時に見てください"]}
+]
