@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"roof_night","dark":0.1,"label":"ROOM TOUR 1.1","title":["3枚で見る","夜の屋上"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"roofn_wall_z","label":"01","title":["屋上のかべ"],"sub":"夜の屋上 ・ 次は デッキ →"},
+ {"type":"photo","photo":"roofn_deck_z","label":"02","title":["屋上のデッキ"],"sub":"かべの となり"},
+ {"type":"photo","photo":"roofn_light_z","label":"03","title":["軒下のあかり"],"sub":"デッキの上"},
+ {"type":"text","photo":"tile_white","dark":0.55,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["住宅ローン早見表 その16","新築の補助金（案）","今夜20時に見てください"]}
+]
