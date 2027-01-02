@@ -1,0 +1,7 @@
+[
+ {"type":"cover","photo":"living_sofa2","dark":0.1,"label":"ROOM TOUR 1.2","title":["3枚で見る","リビングの一角"],"sub":"タップして見てください →"},
+ {"type":"photo","photo":"lsofa_z","label":"01","title":["ソファ"],"sub":"リビング ・ 次は 窓のスクリーン →"},
+ {"type":"photo","photo":"lscreen_z","label":"02","title":["窓のスクリーン"],"sub":"吹き抜けの 窓"},
+ {"type":"photo","photo":"ltvboard_z","label":"03","title":["テレビ台"],"sub":"ソファの むかい"},
+ {"type":"text","photo":"ceiling_wood","dark":0.55,"label":"TONIGHT","title":["今夜20時","リール公開"],"lines":["住宅ローン早見表 その17","35年と50年 借りる額","今夜20時に見てください"]}
+]
